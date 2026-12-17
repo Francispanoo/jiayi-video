@@ -1,0 +1,3249 @@
+{
+ "updated": 1797486432,
+ "partial": false,
+ "rows": [
+  {
+   "title": "家在澳门",
+   "page": "https://tv.cctv.com/2026/12/14/VIDA2N6qHwUTZVsQjVCXA6BR261214.shtml",
+   "total": 34,
+   "image": "https://p5.img.cctvpic.com/fmspic/2026/12/15/7a77fb36b1d74d9682b33475441a1d5e-1.jpg",
+   "genre": "都市",
+   "note": "故事以澳门为背景，从几位自幼一起长大的澳门青年——陈达年、关心、何家俊和关文佑的视角展开。讲述了他们在追逐梦想过程中所经历的挫折与成长，展现了澳门青年在新时代背景下的生活画卷。吴宣仪饰演的林悦成长于澳门老街区，凭借优异成绩考入澳门大学，主修文化遗产保护专业。赵志伟饰演的苏然家境优渥，在金融专业崭露头角，两人在校园学术交流会上相识，之后在澳门国际文化节筹备等事件中携手共进，在各自领域发光发热，为澳门的发展贡献力量 。",
+   "alias": "赵志伟,吴宣仪,马德钟,汤镇业,谭咏麟,恬妞,刘玉翠,李子雄,林晓峰",
+   "en": "央视网",
+   "area": "cn",
+   "category": "tv",
+   "section": "series",
+   "form": "电视剧",
+   "id": "serial:eb2cc68d767e774b",
+   "episodes": [
+    {
+     "n": 1,
+     "page": "https://tv.cctv.com/2026/12/15/VIDEb8drVgUJbwXIrGX8rhqr261215.shtml",
+     "seconds": 2725,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 2,
+     "page": "https://tv.cctv.com/2026/12/15/VIDEcah0C3mpxbaEhsiCU53j261215.shtml",
+     "seconds": 2490,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 3,
+     "page": "https://tv.cctv.com/2026/12/16/VIDEiqKwjLfgicTBd8OYOmXm261216.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 4,
+     "page": "https://tv.cctv.com/2026/12/16/VIDEmy37epFC2lfd71N1kn8z261216.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    }
+   ],
+   "complete": false,
+   "latest": 4,
+   "sources": [
+    {
+     "page": "https://tv.cctv.com/2026/12/15/VIDEb8drVgUJbwXIrGX8rhqr261215.shtml",
+     "label": "央视网",
+     "url": "https://tv.cctv.com/2026/12/15/VIDEb8drVgUJbwXIrGX8rhqr261215.shtml",
+     "kind": "official",
+     "h": 720
+    }
+   ],
+   "duration": 2725,
+   "date": "2026-12-16",
+   "rank": null
+  },
+  {
+   "title": "爱在山海间",
+   "page": "https://tv.cctv.com/2026/09/28/VIDAMniIPhrsBrSROetQt5RF260928.shtml",
+   "total": 20,
+   "image": "https://p1.img.cctvpic.com/fmspic/2026/10/26/d2288f0c3c154f62988805fb8db5ff8c-1.jpg",
+   "genre": "农村",
+   "note": "以苏可为代表的援藏医疗队进驻西部藏区藏安县中心医院。挂职副县长的扶贫干部常征分管医疗、扶贫工作。西部藏区地处高原，因病致贫是当地人民摆脱不了贫困的主要原因，这里是扶贫攻坚战中最坚固的堡垒。苏可、常征带领着像桑吉、路昕这样的90后代培生，在当地藏医杰布、年轻企业家何维等人的协助下，克服重重困难，以坚韧不拔的扶贫精神，在医疗、医药领域给予少数民族、贫困地区人民的帮扶和关怀。他们不仅帮助当地人民彻底脱贫，而且共同创建了多种类藏文化产业和藏药材种植基地，最终走向了绿色致富之路。",
+   "alias": "巩峥,张燕（张馨予）,曲尼次仁",
+   "en": "央视网",
+   "area": "cn",
+   "category": "tv",
+   "section": "series",
+   "form": "电视剧",
+   "id": "serial:bda02a930b9e674b",
+   "episodes": [
+    {
+     "n": 1,
+     "page": "https://tv.cctv.com/2026/10/26/VIDE76ZCgAlPXkyYuW2uv5Lp261026.shtml",
+     "seconds": 2725,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 2,
+     "page": "https://tv.cctv.com/2026/10/26/VIDE2u2xdyzQunASA84gD7Bs261026.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 3,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEf9byZrJPdMWzzpiEcZwr261026.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 4,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEaU6tDm8xpmxnMNwn9Nov261026.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 5,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEb3C9oTug3ME15DvmPtKi261026.shtml",
+     "seconds": 2493,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 6,
+     "page": "https://tv.cctv.com/2026/10/26/VIDENKKpt1IXiUxe59gn24iF261026.shtml",
+     "seconds": 2493,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 7,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEkLVLCayN34F3V2YvS3lf261026.shtml",
+     "seconds": 2493,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 8,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEniKIFQiPYygaJrKZuizA261026.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 9,
+     "page": "https://tv.cctv.com/2026/10/26/VIDELhSAHfZKORjXhCUk89rL261026.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 10,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEKWpJlmrBAjkBS2BmWHdx261026.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 11,
+     "page": "https://tv.cctv.com/2026/10/26/VIDE0BszFzYq8iGnazCbZ55T261026.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 12,
+     "page": "https://tv.cctv.com/2026/10/26/VIDE0vCjYFcXFJJZZCVHeT34261026.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 13,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEPj7mcugiNgPe4T2gbTAJ261026.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 14,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEAl9dDxj4rSuzN1EnI6W7261026.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 15,
+     "page": "https://tv.cctv.com/2026/10/26/VIDExCsXkp2csdel1Ee5Tvf9261026.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 16,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEmbIwX1k3v1aObnZOJWWD261026.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 17,
+     "page": "https://tv.cctv.com/2026/10/26/VIDE6dcIiYOc2aivI9ftZ7Br261026.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 18,
+     "page": "https://tv.cctv.com/2026/10/26/VIDE7bBnjlC23eHv9YqJF8DB261026.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 19,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEvPgVcKseU0J5BXZmZSd6261026.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 20,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEHu6jb8aYBMGtywBN7ueI261026.shtml",
+     "seconds": 2637,
+     "width": 1280,
+     "height": 720
+    }
+   ],
+   "complete": true,
+   "latest": 20,
+   "sources": [
+    {
+     "page": "https://tv.cctv.com/2026/10/26/VIDE76ZCgAlPXkyYuW2uv5Lp261026.shtml",
+     "label": "央视网",
+     "url": "https://tv.cctv.com/2026/10/26/VIDE76ZCgAlPXkyYuW2uv5Lp261026.shtml",
+     "kind": "official",
+     "h": 720
+    }
+   ],
+   "duration": 2725,
+   "date": "2026-10-26",
+   "rank": 2
+  },
+  {
+   "title": "蒸蒸日上",
+   "page": "https://tv.cctv.com/2026/09/24/VIDAjmJ7aTgfioo9JaXqzMVi260924.shtml",
+   "total": 22,
+   "image": "https://p5.img.cctvpic.com/fmspic/2026/11/23/3c47370be49d40a3b32587c5e1d41702-1.jpg",
+   "genre": "都市",
+   "note": "该剧以东北地域特色为背景，讲述女律师萧龙女（高叶饰）因坚持正义原则离开高端律所，在大众浴池二楼组建草根律师团队，与实习律师古苗苗、法考钉子户罗智等组成非典型组合。通过处理民间纠纷案件与昔日同事兼竹马的李信（韩东君饰）展开法律观念交锋，从职场对手到携手合作，在呈现基层法律工作者坚守的同时，展现角色在职业困境中的成长蜕变。剧中融入东北方言、餐饮及洗浴文化，塑造独特的市井法制图景。",
+   "alias": "高叶,韩东君,王皓,张国强,侯岩松,宗元圆,王丽娜,罗辑",
+   "en": "央视网",
+   "area": "cn",
+   "category": "tv",
+   "section": "series",
+   "form": "电视剧",
+   "id": "serial:22cb70aadb642af6",
+   "episodes": [
+    {
+     "n": 1,
+     "page": "https://tv.cctv.com/2026/11/23/VIDE9zBDU42NWJzw9F1xh7B6261123.shtml",
+     "seconds": 2725,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 2,
+     "page": "https://tv.cctv.com/2026/11/23/VIDEdqHlylkmerdRP4CGy0j4261123.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 3,
+     "page": "https://tv.cctv.com/2026/11/23/VIDEm2gpIBfSlexzk2aXTEA0261123.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 4,
+     "page": "https://tv.cctv.com/2026/11/23/VIDE4ce2w47ZVQce6psHBgkm261123.shtml",
+     "seconds": 2490,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 5,
+     "page": "https://tv.cctv.com/2026/11/23/VIDE8YWjqMSo23PVXqQh6UFz261123.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 6,
+     "page": "https://tv.cctv.com/2026/11/23/VIDEs55hpr4cu0waaQI2INuj261123.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 7,
+     "page": "https://tv.cctv.com/2026/11/23/VIDEXA25vORIaabeJC9pCaPk261123.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 8,
+     "page": "https://tv.cctv.com/2026/11/23/VIDELQKsbjB9ic19wbkuOEAl261123.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 9,
+     "page": "https://tv.cctv.com/2026/11/23/VIDELhMmCfE7PT3h8HsVJ5VG261123.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 10,
+     "page": "https://tv.cctv.com/2026/11/23/VIDEou3VZTLrPo5qut9DLnZ3261123.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 11,
+     "page": "https://tv.cctv.com/2026/11/23/VIDETWP9kK9tErwJt8gZ59Gh261123.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 12,
+     "page": "https://tv.cctv.com/2026/11/23/VIDEZlzMD9IeAmWPauGcjtmR261123.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 13,
+     "page": "https://tv.cctv.com/2026/11/23/VIDEo8jSfK0G1v3prL9TdTHE261123.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 14,
+     "page": "https://tv.cctv.com/2026/11/23/VIDEVZufgBvQ8dcl77YFIxAL261123.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 15,
+     "page": "https://tv.cctv.com/2026/11/23/VIDEvK7c17f3AA6q1cIALqpP261123.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 16,
+     "page": "https://tv.cctv.com/2026/11/23/VIDE4Mjj644MHLcerSMw2Rhh261123.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 17,
+     "page": "https://tv.cctv.com/2026/11/23/VIDE76LSHlDXf4WcJ47yp1MN261123.shtml",
+     "seconds": 2490,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 18,
+     "page": "https://tv.cctv.com/2026/11/23/VIDEDGpEbXpiywxXAU2DY19N261123.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 19,
+     "page": "https://tv.cctv.com/2026/11/23/VIDEIiJoPNgCX6Tjl3agclQP261123.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 20,
+     "page": "https://tv.cctv.com/2026/11/23/VIDEPXLIQ9SKuXoxNazMziTn261123.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 21,
+     "page": "https://tv.cctv.com/2026/11/23/VIDEF0V9bGGNAy4H1ARtSKM7261123.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 22,
+     "page": "https://tv.cctv.com/2026/11/23/VIDEfsK5RNGffAX9In0p2LF6261123.shtml",
+     "seconds": 2637,
+     "width": 1280,
+     "height": 720
+    }
+   ],
+   "complete": true,
+   "latest": 22,
+   "sources": [
+    {
+     "page": "https://tv.cctv.com/2026/11/23/VIDE9zBDU42NWJzw9F1xh7B6261123.shtml",
+     "label": "央视网",
+     "url": "https://tv.cctv.com/2026/11/23/VIDE9zBDU42NWJzw9F1xh7B6261123.shtml",
+     "kind": "official",
+     "h": 720
+    }
+   ],
+   "duration": 2725,
+   "date": "2026-11-23",
+   "rank": 1
+  },
+  {
+   "title": "征途",
+   "page": "https://tv.cctv.com/2026/09/24/VIDAuFXzIgJy9ec7xyKUXZCx260924.shtml",
+   "total": 28,
+   "image": "https://p5.img.cctvpic.com/fmspic/2026/10/26/4fa573f392e8445dbeee4fcef9878524-1.jpg",
+   "genre": "革命",
+   "note": "本剧截取长征懋功会师后矛盾交织、路线斗争与民族工作任务艰巨的关键历史阶段，围绕北上、南下路线之争，再现党中央维护全党全军团结的重大史实。",
+   "alias": "李健,张宁江,吴其江,林江国,周征波,侯京健,洛桑念扎,夏德俊,王挺,牛骏峰,傅晶",
+   "en": "央视网",
+   "area": "cn",
+   "category": "tv",
+   "section": "series",
+   "form": "电视剧",
+   "id": "serial:e5dea2b3f873de7b",
+   "episodes": [
+    {
+     "n": 1,
+     "page": "https://tv.cctv.com/2026/10/26/VIDE5YOk4d99r7KkZAqnHibT261026.shtml",
+     "seconds": 2725,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 2,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEB4Q9a44hZIOrzOTE9rAW261026.shtml",
+     "seconds": 2494,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 3,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEJrymD8oWV3VsS44j2TIC261026.shtml",
+     "seconds": 2493,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 4,
+     "page": "https://tv.cctv.com/2026/10/26/VIDE6Mn4MV0mInf9ngZxiX8d261026.shtml",
+     "seconds": 2493,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 5,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEHAsfE60VplNg8C2ZCKK6261026.shtml",
+     "seconds": 2494,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 6,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEzHUfHhNGqL0k4jhJeyfU261026.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 7,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEDTWQ7ofR2UYCDoIF8rxN261026.shtml",
+     "seconds": 2494,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 8,
+     "page": "https://tv.cctv.com/2026/10/26/VIDERzNN9OKgKkDLfzTCznzx261026.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 9,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEmBzh1OUpvdKN0XWP26Uw261026.shtml",
+     "seconds": 2494,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 10,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEzPmcZ7xT8fy5bat0YsHg261026.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 11,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEqI36NYiAoow4UM5mSTNS261026.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 12,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEXyq4q3W5hFsVYmKGvq3L261026.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 13,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEvYhp8NYNJHmPtAl5qvfS261026.shtml",
+     "seconds": 2493,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 14,
+     "page": "https://tv.cctv.com/2026/10/26/VIDECVP59qqhqmx2aysMF5Wx261026.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 15,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEgy5BKXCGf0XOeoi9Cbz8261026.shtml",
+     "seconds": 2494,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 16,
+     "page": "https://tv.cctv.com/2026/10/26/VIDE4xr0ktDNhJk06Gg9VTgN261026.shtml",
+     "seconds": 2494,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 17,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEwRlfQNqdFdJM7LjE2EH0261026.shtml",
+     "seconds": 2493,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 18,
+     "page": "https://tv.cctv.com/2026/10/26/VIDElNimScdz7rJILuTGAFLS261026.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 19,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEAVYZ7EtSBlYHHMKTEiAC261026.shtml",
+     "seconds": 2490,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 20,
+     "page": "https://tv.cctv.com/2026/10/26/VIDE4XQ02WnLjjfhpisYo5EE261026.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 21,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEqxXlvNxIFcIvSHN5zIHp261026.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 22,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEWW6EZ1Q8o7QODQfBYuPu261026.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 23,
+     "page": "https://tv.cctv.com/2026/10/26/VIDESnaDCOl26B8AIRzcrThX261026.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 24,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEtjsWZU65GLVjbugpK2qT261026.shtml",
+     "seconds": 2493,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 25,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEMtWdGZFQmsDv0G8E8V5X261026.shtml",
+     "seconds": 2494,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 26,
+     "page": "https://tv.cctv.com/2026/10/26/VIDEwP4WmgceELy70w0BIM8Z261026.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 27,
+     "page": "https://tv.cctv.com/2026/10/26/VIDECQXz7sLXYVbWhINROfhf261026.shtml",
+     "seconds": 2493,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 28,
+     "page": "https://tv.cctv.com/2026/10/26/VIDE5UiE450RRx8Dr3gb7neD261026.shtml",
+     "seconds": 2638,
+     "width": 1280,
+     "height": 720
+    }
+   ],
+   "complete": true,
+   "latest": 28,
+   "sources": [
+    {
+     "page": "https://tv.cctv.com/2026/10/26/VIDE5YOk4d99r7KkZAqnHibT261026.shtml",
+     "label": "央视网",
+     "url": "https://tv.cctv.com/2026/10/26/VIDE5YOk4d99r7KkZAqnHibT261026.shtml",
+     "kind": "official",
+     "h": 720
+    }
+   ],
+   "duration": 2725,
+   "date": "2026-10-26",
+   "rank": 3
+  },
+  {
+   "title": "能有多大事",
+   "page": "https://tv.cctv.com/2026/08/10/VIDAanUn3LgGUcZPT5iaKy8g260810.shtml",
+   "total": 30,
+   "image": "https://p3.img.cctvpic.com/fmspic/2026/10/08/f222b43ad14141649b545d0ab4eae722-1.jpg",
+   "genre": "都市",
+   "note": "五星大厨许多金辛苦大半辈子，退休时衣食无忧，准备告诉儿女们自己和黄昏恋女友马小芬的婚事，还打算完婚后周游世界，哪知他幸福的晚年生活却因为小儿子被骗巨款完全乱了套。尽管法律条文认定成年孩子的债务与他没有任何连带关系，但是，为了减轻小儿子的罪行，为了一份担当，许多金卖房打工，走上“子债父偿”的艰辛路。而被骗的小儿子许小成在寻找骗子的讨债路上同样艰辛，最终他协助警察破获大案，还自己清白。尽管许多金子债父偿让家人误解，窘迫生活把他逼入死角，但他依然保持乐观的态度和做人的良心，树立了自己是“打不死的老强”的顽强形象。许多金的担当、坚韧、自强得到所有人的理解，他也闯出新天地，办起了托老所，赢得马小芬忠贞不",
+   "alias": "李幼斌,史兰芽,袁志博,任东霖,孙桂田,马杰,迟志强",
+   "en": "央视网",
+   "area": "cn",
+   "category": "tv",
+   "section": "series",
+   "form": "电视剧",
+   "id": "serial:1098e51e7ec709f9",
+   "episodes": [
+    {
+     "n": 1,
+     "page": "https://tv.cctv.com/2026/10/08/VIDE5pO6by6AceqjnvA4XKFa261008.shtml",
+     "seconds": 2725,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 2,
+     "page": "https://tv.cctv.com/2026/10/09/VIDEZ64bpko1rE5nRJ0EfHbi261009.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 3,
+     "page": "https://tv.cctv.com/2026/10/08/VIDE9ZTcxzRVWuolzU9HAqi6261008.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 4,
+     "page": "https://tv.cctv.com/2026/10/08/VIDE1aB3dlQWSuHrD059sN5q261008.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 5,
+     "page": "https://tv.cctv.com/2026/10/09/VIDEaxiLPaN1Gi7oPKcmb9wS261009.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 6,
+     "page": "https://tv.cctv.com/2026/10/08/VIDE2SlmSia7azBam9voB7Cp261008.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 7,
+     "page": "https://tv.cctv.com/2026/10/09/VIDEFY6eXElTQkjqo1OkAaSb261009.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 8,
+     "page": "https://tv.cctv.com/2026/10/08/VIDEUZcMd4BzHpTFKNFqt1qT261008.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 9,
+     "page": "https://tv.cctv.com/2026/10/08/VIDE8m5LGdmDZgV1vdL6QaH0261008.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 10,
+     "page": "https://tv.cctv.com/2026/10/09/VIDEBdUoYdVkOREJ6qLYLz1n261009.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 11,
+     "page": "https://tv.cctv.com/2026/10/08/VIDEZ8zeaF57ZJPqMW3zkrRi261008.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 12,
+     "page": "https://tv.cctv.com/2026/10/09/VIDEAut3yDix5RgUSqRWcCUR261009.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 13,
+     "page": "https://tv.cctv.com/2026/10/09/VIDEUU5ifd1Jc4RckZgfB2jq261009.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 14,
+     "page": "https://tv.cctv.com/2026/10/08/VIDEU91m7hNPDLcrXylkgjyh261008.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 15,
+     "page": "https://tv.cctv.com/2026/10/08/VIDEqddm3Fcjcce3KXftKCaS261008.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 16,
+     "page": "https://tv.cctv.com/2026/10/09/VIDEWBU6qWpZM2eJXKZ48DZJ261009.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 17,
+     "page": "https://tv.cctv.com/2026/10/08/VIDEGYzxp9XPle9cgkN9QZaA261008.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 18,
+     "page": "https://tv.cctv.com/2026/10/09/VIDEoIO7Q3qiJhjEPwO6IEV2261009.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 19,
+     "page": "https://tv.cctv.com/2026/10/08/VIDEVurKnPXTvioAxtoeKNLt261008.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 20,
+     "page": "https://tv.cctv.com/2026/10/08/VIDEmHMZSYA85oMhSkTbiFBw261008.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 21,
+     "page": "https://tv.cctv.com/2026/10/09/VIDEUk3DoizP8nw0rnqjr71b261009.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 22,
+     "page": "https://tv.cctv.com/2026/10/08/VIDEWGfb4MQOFttK1LuMy1H0261008.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 23,
+     "page": "https://tv.cctv.com/2026/10/09/VIDEZB9anKgSTrEBMmWAoXs2261009.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 24,
+     "page": "https://tv.cctv.com/2026/10/09/VIDEOxI1405Pkyb7YRrcKBpD261009.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 25,
+     "page": "https://tv.cctv.com/2026/10/09/VIDEI3a3qSwWYcTuUBtPsF8C261009.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 26,
+     "page": "https://tv.cctv.com/2026/10/09/VIDEUZ5gHqU8crTF01RtzLsj261009.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 27,
+     "page": "https://tv.cctv.com/2026/10/09/VIDEyWP2nISAibqkaB4AjMvh261009.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 28,
+     "page": "https://tv.cctv.com/2026/10/08/VIDEA96ppUEdait3ToFXcoAQ261008.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 29,
+     "page": "https://tv.cctv.com/2026/10/08/VIDEl4g0rCEJyGy4gGgkmSkl261008.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 30,
+     "page": "https://tv.cctv.com/2026/10/08/VIDE4gQYOM6pkgWLzv82gi84261008.shtml",
+     "seconds": 2637,
+     "width": 1280,
+     "height": 720
+    }
+   ],
+   "complete": true,
+   "latest": 30,
+   "sources": [
+    {
+     "page": "https://tv.cctv.com/2026/10/08/VIDE5pO6by6AceqjnvA4XKFa261008.shtml",
+     "label": "央视网",
+     "url": "https://tv.cctv.com/2026/10/08/VIDE5pO6by6AceqjnvA4XKFa261008.shtml",
+     "kind": "official",
+     "h": 720
+    }
+   ],
+   "duration": 2725,
+   "date": "2026-10-08",
+   "rank": 4
+  },
+  {
+   "title": "米良与麦青",
+   "page": "https://tv.cctv.com/2026/07/31/VIDAvFUchAmJglXO5UTNzJpQ260731.shtml",
+   "total": 26,
+   "image": "https://p4.img.cctvpic.com/fmspic/2026/11/29/82951e53baf5492aa9e3cf3422e4ab45-1.jpg",
+   "genre": "农村",
+   "note": "剧情围绕返乡大学生米良（赵波饰）与新任村支书麦青（瑛子饰）展开，讲述两人为建设家乡进行探索和尝试，通过推行“放鹿归山”生态实践、开展“心灵环保”行动、组建“良心督察队”、建设蔬菜大棚等举措，历经重重磨难，最终带领村民实现生态与心灵双环保的故事。该剧以长春市双阳区鹿乡镇的梅花鹿产业为创作题材，取景地双阳区太平镇被打造为“鹿鸣村”影视基地，剧中融入了东北乡村风貌、人才引进、乡村环境整治等元素。",
+   "alias": "赵波,瑛子,来喜,杜沁怡",
+   "en": "央视网",
+   "area": "cn",
+   "category": "tv",
+   "section": "series",
+   "form": "电视剧",
+   "id": "serial:f54b44d6c9d79af4",
+   "episodes": [
+    {
+     "n": 1,
+     "page": "https://tv.cctv.com/2026/11/29/VIDEyt0jGAWv9Hgw3NEPAHUU261129.shtml",
+     "seconds": 2725,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 2,
+     "page": "https://tv.cctv.com/2026/11/29/VIDEeiQEWct6B0ryEnHlFqxO261129.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 3,
+     "page": "https://tv.cctv.com/2026/11/29/VIDE4CemvSOxaezoe6MQeBvP261129.shtml",
+     "seconds": 2490,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 4,
+     "page": "https://tv.cctv.com/2026/11/29/VIDEmKRu4gLM4R1SBS24lxUW261129.shtml",
+     "seconds": 2490,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 5,
+     "page": "https://tv.cctv.com/2026/11/29/VIDEl74c2dWFT8BgtuFLO07X261129.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 6,
+     "page": "https://tv.cctv.com/2026/11/29/VIDEnC7oNdwJMzKMoDtf9tz9261129.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 7,
+     "page": "https://tv.cctv.com/2026/11/29/VIDEdBT3DF0ujjyGuUDS18on261129.shtml",
+     "seconds": 2490,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 8,
+     "page": "https://tv.cctv.com/2026/11/29/VIDErOLP4yvPQqhEnJvjMdz4261129.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 9,
+     "page": "https://tv.cctv.com/2026/11/29/VIDEk4i1PoiXy9NGHyHt9leO261129.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 10,
+     "page": "https://tv.cctv.com/2026/11/29/VIDEfOIwp4XAPFLFpT6cELGk261129.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 11,
+     "page": "https://tv.cctv.com/2026/11/29/VIDEANnaeeckBb2xLJXzdFee261129.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 12,
+     "page": "https://tv.cctv.com/2026/11/29/VIDEO0wGqde6VlKG0OfuisnI261129.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 13,
+     "page": "https://tv.cctv.com/2026/11/29/VIDEz8nYr0hePbcIwPFYciLj261129.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 14,
+     "page": "https://tv.cctv.com/2026/11/29/VIDEfKmfrOL3TKy2Ge41AxvF261129.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 15,
+     "page": "https://tv.cctv.com/2026/11/29/VIDE2GmCDCUq2kXBvxwTeJdh261129.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 16,
+     "page": "https://tv.cctv.com/2026/11/29/VIDEMBHxmGRArsvG9PucsxNa261129.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 17,
+     "page": "https://tv.cctv.com/2026/11/29/VIDEzkEAxQP0UPMNLmfFVz0a261129.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 18,
+     "page": "https://tv.cctv.com/2026/11/29/VIDE7fRttI693uX8ToRM3Bph261129.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 19,
+     "page": "https://tv.cctv.com/2026/11/29/VIDEEBakq9tWARW5n64GdqGl261129.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 20,
+     "page": "https://tv.cctv.com/2026/11/29/VIDEc9y4z5rEO5iXhydTbliC261129.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 21,
+     "page": "https://tv.cctv.com/2026/11/29/VIDERJPsXB3uxMNz3IykuCvb261129.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 22,
+     "page": "https://tv.cctv.com/2026/11/29/VIDEu9zLF62Bdck5eDVo3DCh261129.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 23,
+     "page": "https://tv.cctv.com/2026/11/29/VIDEDV9HHj9ZBDXIJguzotuI261129.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 24,
+     "page": "https://tv.cctv.com/2026/11/29/VIDEihwjGbrcr2A52jFrY0Sz261129.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 25,
+     "page": "https://tv.cctv.com/2026/11/29/VIDECcapgjBzmPmlDLhyhZjV261129.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 26,
+     "page": "https://tv.cctv.com/2026/11/29/VIDE1Q4OTM47MUqTd4HZiVPi261129.shtml",
+     "seconds": 2635,
+     "width": 1280,
+     "height": 720
+    }
+   ],
+   "complete": true,
+   "latest": 26,
+   "sources": [
+    {
+     "page": "https://tv.cctv.com/2026/11/29/VIDEyt0jGAWv9Hgw3NEPAHUU261129.shtml",
+     "label": "央视网",
+     "url": "https://tv.cctv.com/2026/11/29/VIDEyt0jGAWv9Hgw3NEPAHUU261129.shtml",
+     "kind": "official",
+     "h": 720
+    }
+   ],
+   "duration": 2725,
+   "date": "2026-11-29",
+   "rank": 5
+  },
+  {
+   "title": "九个弹孔",
+   "page": "https://tv.cctv.com/2026/07/02/VIDAg6SmTr86J5RHKigfvSNe260702.shtml",
+   "total": 29,
+   "image": "https://p1.img.cctvpic.com/fmspic/2026/08/16/85a5e7dfa9f842488efe32b28f885428-1.jpg",
+   "genre": "革命",
+   "note": "电视剧《九个弹孔》，讲述了主人公李智信历经九次生死，坚守信仰，以孤狼般的勇猛厮杀于战场，以舍己为国、敢于担当的精神开辟敌后根据地，屡次出色完成任务，最终成长为一代出色的革命将领。剧本着重笔墨，突出表现了革命年代李智信如何以“孤狼”意志与敌军拼搏，以“舍得”精神赢得各阶层人士的信任，对年轻一代有着深刻的教育意义。",
+   "alias": "张桐,何雨虹,卫仑,徐百慧,杨轶,齐奎,孙绍龙,傅亨,任祐萱",
+   "en": "央视网",
+   "area": "cn",
+   "category": "tv",
+   "section": "series",
+   "form": "电视剧",
+   "id": "serial:ca48ee291c003421",
+   "episodes": [
+    {
+     "n": 1,
+     "page": "https://tv.cctv.com/2026/08/16/VIDE0sYSkQoKRHxqdqx4qMXN260816.shtml",
+     "seconds": 2724,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 2,
+     "page": "https://tv.cctv.com/2026/08/16/VIDEOAd0CwCr8oK8MOvC6gXF260816.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 3,
+     "page": "https://tv.cctv.com/2026/08/16/VIDEgJZbCkWuGZiaypXreAMR260816.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 4,
+     "page": "https://tv.cctv.com/2026/08/16/VIDEz1OVQWANGSsPwpmambEv260816.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 5,
+     "page": "https://tv.cctv.com/2026/08/16/VIDE1bsfmowYyuPkEJOVnB6A260816.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 6,
+     "page": "https://tv.cctv.com/2026/08/16/VIDE5wgOExtSt70fum8doA4o260816.shtml",
+     "seconds": 2493,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 7,
+     "page": "https://tv.cctv.com/2026/08/16/VIDEjs4ZinYRuZQ8pMtkyL6I260816.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 8,
+     "page": "https://tv.cctv.com/2026/08/16/VIDESIu1xN6S6IEg349Bm9Ak260816.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 9,
+     "page": "https://tv.cctv.com/2026/08/16/VIDEs54QLGZ1PmJoJ3KqIfib260816.shtml",
+     "seconds": 2493,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 10,
+     "page": "https://tv.cctv.com/2026/08/16/VIDEdOiY1WuNZV0XoTST0vfc260816.shtml",
+     "seconds": 2494,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 11,
+     "page": "https://tv.cctv.com/2026/08/16/VIDE6cA92oCGVAkHIVcbLubw260816.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 12,
+     "page": "https://tv.cctv.com/2026/08/16/VIDEtQ9etxE7OMrQqxGUhhbO260816.shtml",
+     "seconds": 2494,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 13,
+     "page": "https://tv.cctv.com/2026/08/16/VIDEAXZ4xwZPoZ3uTaqApaSB260816.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 14,
+     "page": "https://tv.cctv.com/2026/08/16/VIDELN2RXahr8QvGhNXz1alK260816.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 15,
+     "page": "https://tv.cctv.com/2026/08/16/VIDE49PTwz5jyTNaWGeUGx8H260816.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 16,
+     "page": "https://tv.cctv.com/2026/08/16/VIDEVFyYYoTrZ15Jks979Hff260816.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 17,
+     "page": "https://tv.cctv.com/2026/08/16/VIDE2j9ggLqURHM6eSr9NXnc260816.shtml",
+     "seconds": 2494,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 18,
+     "page": "https://tv.cctv.com/2026/08/16/VIDE8q4kAWxr5xUI5mz016uw260816.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 19,
+     "page": "https://tv.cctv.com/2026/08/16/VIDEG27uHDLHcIXIsOxcop85260816.shtml",
+     "seconds": 2494,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 20,
+     "page": "https://tv.cctv.com/2026/08/16/VIDEUiGHzXYtZ1gSZYbyX8Bc260816.shtml",
+     "seconds": 2493,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 21,
+     "page": "https://tv.cctv.com/2026/08/16/VIDE8WbRDS5ZE4In9jdgF9W7260816.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 22,
+     "page": "https://tv.cctv.com/2026/08/16/VIDE6n4LvSl11Rozyqk9t4iz260816.shtml",
+     "seconds": 2493,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 23,
+     "page": "https://tv.cctv.com/2026/08/16/VIDEbjRQlXel0Lb2pewK9mdh260816.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 24,
+     "page": "https://tv.cctv.com/2026/08/16/VIDEfkhA6GIAO7YO5xiDk47Z260816.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 25,
+     "page": "https://tv.cctv.com/2026/08/16/VIDEH1aXKjiobP2c69KHpGL0260816.shtml",
+     "seconds": 2493,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 26,
+     "page": "https://tv.cctv.com/2026/08/16/VIDEwVD6UuM78J0P3tfDrxOg260816.shtml",
+     "seconds": 2493,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 27,
+     "page": "https://tv.cctv.com/2026/08/16/VIDE0i6t1EQEWkpxa9p40dCS260816.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 28,
+     "page": "https://tv.cctv.com/2026/08/16/VIDEwFGAWKBXHoARCvMrFapQ260816.shtml",
+     "seconds": 2494,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 29,
+     "page": "https://tv.cctv.com/2026/08/16/VIDEiREUbbaKHoKJtgHTGsD8260816.shtml",
+     "seconds": 2636,
+     "width": 1280,
+     "height": 720
+    }
+   ],
+   "complete": true,
+   "latest": 29,
+   "sources": [
+    {
+     "page": "https://tv.cctv.com/2026/08/16/VIDE0sYSkQoKRHxqdqx4qMXN260816.shtml",
+     "label": "央视网",
+     "url": "https://tv.cctv.com/2026/08/16/VIDE0sYSkQoKRHxqdqx4qMXN260816.shtml",
+     "kind": "official",
+     "h": 720
+    }
+   ],
+   "duration": 2724,
+   "date": "2026-08-16",
+   "rank": 6
+  },
+  {
+   "title": "种墨园",
+   "page": "https://tv.cctv.com/2026/06/23/VIDAYJ2BvHi8nsgXuCWAR8aT260623.shtml",
+   "total": 34,
+   "image": "https://p3.img.cctvpic.com/fmspic/2026/06/23/e2806026cf7f49bdbd55234950298e94-1.jpg",
+   "genre": "都市",
+   "note": "该剧是首部聚焦人类非物质文化遗产宣纸制作技艺的电视剧作品，被列为安徽文艺创作“一号工程” 。该剧讲述在北京工作的林依然因母亲患病选择回乡考公，入职桃花镇经发办后，为拯救当地以千年宣家为代表的传统宣纸产业，通过开发宣纸笔记本、拉取北京宣纸壁纸订单、筹办文房四宝文化节等方式助力产业转型，并与宣纸匠人宣楌共同探索可持续发展道路的故事。",
+   "alias": "郑业成,张月,马少骅,王茜华,印小天,,胡耘豪,熊睿玲,宋禹,瑛子,丁勇岱",
+   "en": "央视网",
+   "area": "cn",
+   "category": "tv",
+   "section": "series",
+   "form": "电视剧",
+   "id": "serial:f8242d20a1e875da",
+   "episodes": [
+    {
+     "n": 1,
+     "page": "https://tv.cctv.com/2026/06/23/VIDEJSB28gcr804v7OoSjela260623.shtml",
+     "seconds": 2725,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 2,
+     "page": "https://tv.cctv.com/2026/06/24/VIDEGKcW5uIW3uJMPQJV5zSV260624.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 3,
+     "page": "https://tv.cctv.com/2026/06/24/VIDEuAWdDwuUDpLzw6xExsf3260624.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 4,
+     "page": "https://tv.cctv.com/2026/06/25/VIDEsKmdRPtH8xhsu6yGiwoz260625.shtml",
+     "seconds": 2493,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 5,
+     "page": "https://tv.cctv.com/2026/06/25/VIDEzb93U3km4e5TiGXErLX3260625.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 6,
+     "page": "https://tv.cctv.com/2026/06/26/VIDEAA3tvOWZVdaD02EzczeP260626.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 7,
+     "page": "https://tv.cctv.com/2026/06/29/VIDEm9QimuaE2lHUMGMLj8UW260629.shtml",
+     "seconds": 2490,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 8,
+     "page": "https://tv.cctv.com/2026/06/29/VIDEnH1ICApGGkO2qFu81apI260629.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 9,
+     "page": "https://tv.cctv.com/2026/06/30/VIDE91nmmQYLJz8vpHWGRpzq260630.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 10,
+     "page": "https://tv.cctv.com/2026/06/30/VIDEyneomHSGatu6UkrseIpR260630.shtml",
+     "seconds": 2493,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 11,
+     "page": "https://tv.cctv.com/2026/07/01/VIDEcv7sMCh67BzmmUE8mLOk260701.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 12,
+     "page": "https://tv.cctv.com/2026/07/02/VIDENV40mr4fluTVXeLuJA1J260702.shtml",
+     "seconds": 2494,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 13,
+     "page": "https://tv.cctv.com/2026/07/02/VIDE8w1qtDVBg4FBQe1p9AdH260702.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 14,
+     "page": "https://tv.cctv.com/2026/07/03/VIDE8z1RJg3K9qUw2MsxhPcG260703.shtml",
+     "seconds": 2494,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 15,
+     "page": "https://tv.cctv.com/2026/07/06/VIDEsQqtEXmXn0FesQ8pWt6G260706.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 16,
+     "page": "https://tv.cctv.com/2026/07/06/VIDEVVpaQWjLbys1NZ1HeHTp260706.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 17,
+     "page": "https://tv.cctv.com/2026/07/07/VIDEKIzLzxMjWXW8neH4YsHn260707.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 18,
+     "page": "https://tv.cctv.com/2026/07/07/VIDEbqIXlxNO2rhMAPj5tn8c260707.shtml",
+     "seconds": 2494,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 19,
+     "page": "https://tv.cctv.com/2026/07/08/VIDEWJs7tSjMk30NZG0NUgQj260708.shtml",
+     "seconds": 2493,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 20,
+     "page": "https://tv.cctv.com/2026/07/08/VIDEgFeaVeML8trs9ad7icQt260708.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 21,
+     "page": "https://tv.cctv.com/2026/07/09/VIDEKZsDZO2n5RiShNZgcUU9260709.shtml",
+     "seconds": 2494,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 22,
+     "page": "https://tv.cctv.com/2026/07/09/VIDEGdnSQvqguyw3O4NTXT6X260709.shtml",
+     "seconds": 2493,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 23,
+     "page": "https://tv.cctv.com/2026/07/10/VIDEdkLZtuFFLG2I2DhXpoGA260710.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 24,
+     "page": "https://tv.cctv.com/2026/07/13/VIDEDVAGsycwHLN1TBP0amxB260713.shtml",
+     "seconds": 2495,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 25,
+     "page": "https://tv.cctv.com/2026/07/13/VIDEDp3vhMVGLgWLJcm5FbJN260713.shtml",
+     "seconds": 2494,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 26,
+     "page": "https://tv.cctv.com/2026/07/14/VIDESOZaiNVzvzr3DE8v92dU260714.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 27,
+     "page": "https://tv.cctv.com/2026/07/14/VIDEmBtD3HNu0yOSciqZUC6H260714.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 28,
+     "page": "https://tv.cctv.com/2026/07/15/VIDExLeLEnoxmpPhA4UVLNVn260715.shtml",
+     "seconds": 2493,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 29,
+     "page": "https://tv.cctv.com/2026/07/15/VIDEj2vwPsxxRBP8t7HfU5Pa260715.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 30,
+     "page": "https://tv.cctv.com/2026/07/16/VIDELqqQD3s3K9EHAmhbPUPL260716.shtml",
+     "seconds": 2493,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 31,
+     "page": "https://tv.cctv.com/2026/07/16/VIDEfnhnUQSDYRo28H5OzdSK260716.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 32,
+     "page": "https://tv.cctv.com/2026/07/17/VIDEY17EVw5wcTxwZ42wtb4o260717.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 33,
+     "page": "https://tv.cctv.com/2026/07/19/VIDEXb3jS6saIJJU7Vq2515Q260719.shtml",
+     "seconds": 2494,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 34,
+     "page": "https://tv.cctv.com/2026/07/19/VIDEHL3fwfgM5t821l9cjgGU260719.shtml",
+     "seconds": 2637,
+     "width": 1280,
+     "height": 720
+    }
+   ],
+   "complete": true,
+   "latest": 34,
+   "sources": [
+    {
+     "page": "https://tv.cctv.com/2026/06/23/VIDEJSB28gcr804v7OoSjela260623.shtml",
+     "label": "央视网",
+     "url": "https://tv.cctv.com/2026/06/23/VIDEJSB28gcr804v7OoSjela260623.shtml",
+     "kind": "official",
+     "h": 720
+    }
+   ],
+   "duration": 2725,
+   "date": "2026-07-19",
+   "rank": 7
+  },
+  {
+   "title": "星月征途",
+   "page": "https://tv.cctv.com/2026/06/09/VIDAo7h09tLB0WMqOC7e1775260609.shtml",
+   "total": 20,
+   "image": "https://p5.img.cctvpic.com/fmspic/2026/11/01/1fa7a1b6a9e3448db0d0f67bf75aaadc-1.jpg",
+   "genre": "其他",
+   "note": "《星月征途》围绕拥有航天梦的吴畏展开，他入职档案馆后因表现突出被选入飞控中心牧星战队，与曾产生矛盾的学霸应子期成为队友。两人从最初的对立到经历国际空间轨道大赛、皓月四号及五号等任务后逐渐合作，最终协力完成月壤采集任务。",
+   "alias": "屈楚萧,方逸伦,蒋梦婕",
+   "en": "央视网",
+   "area": "cn",
+   "category": "tv",
+   "section": "series",
+   "form": "电视剧",
+   "id": "serial:f6aa8ee7f0957dc6",
+   "episodes": [
+    {
+     "n": 1,
+     "page": "https://tv.cctv.com/2026/11/01/VIDEjCjCb4WyllsMCitemZv0261101.shtml",
+     "seconds": 2725,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 2,
+     "page": "https://tv.cctv.com/2026/11/01/VIDEikzPDLC4jLU8MWjLC3R1261101.shtml",
+     "seconds": 2490,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 3,
+     "page": "https://tv.cctv.com/2026/11/01/VIDEDjlRiZh0hXP1pkFHpYLy261101.shtml",
+     "seconds": 2490,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 4,
+     "page": "https://tv.cctv.com/2026/11/01/VIDEgfXeuW7sgDUypUf25ox1261101.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 5,
+     "page": "https://tv.cctv.com/2026/11/01/VIDExLiYtTXcUMbHhCgbAIXC261101.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 6,
+     "page": "https://tv.cctv.com/2026/11/01/VIDELOQ6aFx2UW7V6MVNlReX261101.shtml",
+     "seconds": 2490,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 7,
+     "page": "https://tv.cctv.com/2026/11/01/VIDEpCzJKLNnMlw2QwOTfziO261101.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 8,
+     "page": "https://tv.cctv.com/2026/11/01/VIDEmhh9TptrIfKR7DVeq3Wm261101.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 9,
+     "page": "https://tv.cctv.com/2026/11/01/VIDEB6F8l3dOdkQZI2mmjViZ261101.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 10,
+     "page": "https://tv.cctv.com/2026/11/01/VIDEcxusimbZNKEXKz1lcsJX261101.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 11,
+     "page": "https://tv.cctv.com/2026/11/01/VIDEcBLRe1hYQkZFfjio7QjA261101.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 12,
+     "page": "https://tv.cctv.com/2026/11/01/VIDEEGGvIKpOPVMu2btLgc9X261101.shtml",
+     "seconds": 2493,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 13,
+     "page": "https://tv.cctv.com/2026/11/01/VIDENGb8gJHsB1E9I8P0rPgc261101.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 14,
+     "page": "https://tv.cctv.com/2026/11/01/VIDELjEdHW8hPNhQZ7aOUqcn261101.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 15,
+     "page": "https://tv.cctv.com/2026/11/01/VIDEERpWNsd1qJxiOhrwEJHT261101.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 16,
+     "page": "https://tv.cctv.com/2026/11/01/VIDEVYmJQLRZeFaFFoLlbRni261101.shtml",
+     "seconds": 2490,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 17,
+     "page": "https://tv.cctv.com/2026/11/01/VIDE5sLlwlKtbcIMaHxnhTEu261101.shtml",
+     "seconds": 2490,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 18,
+     "page": "https://tv.cctv.com/2026/11/01/VIDEELGPE2lGye58JCbUAhl1261101.shtml",
+     "seconds": 2490,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 19,
+     "page": "https://tv.cctv.com/2026/11/01/VIDEgqYXZAtnRLhekWSwq1Ik261101.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 20,
+     "page": "https://tv.cctv.com/2026/11/01/VIDEBfdgm1Zr5NQVzldfwhgq261101.shtml",
+     "seconds": 2637,
+     "width": 1280,
+     "height": 720
+    }
+   ],
+   "complete": true,
+   "latest": 20,
+   "sources": [
+    {
+     "page": "https://tv.cctv.com/2026/11/01/VIDEjCjCb4WyllsMCitemZv0261101.shtml",
+     "label": "央视网",
+     "url": "https://tv.cctv.com/2026/11/01/VIDEjCjCb4WyllsMCitemZv0261101.shtml",
+     "kind": "official",
+     "h": 720
+    }
+   ],
+   "duration": 2725,
+   "date": "2026-11-01",
+   "rank": 10
+  },
+  {
+   "title": "太行谣",
+   "page": "https://tv.cctv.com/2026/05/25/VIDAVhpV7rMK8ONHibkGORtr260525.shtml",
+   "total": 24,
+   "image": "https://p4.img.cctvpic.com/fmspic/2026/07/09/2bd91300b6c444479cee491ad43473ff-1.jpg",
+   "genre": "革命",
+   "note": "其创作蓝本是抗日战争时期，发生在太行山革命根据地、特别是左权县的真实历史事件。 当时，八路军总部、中共中央北方局等机关曾长期驻扎在左权县。 许多奔赴前线的将士不得不将年幼的子女留在后方。 于是，当地一大批普通农村妇女，不顾自身安危和生活的极度贫困，自愿承担起了哺育这些革命后代的重任，她们被尊称为“太行奶娘”。",
+   "alias": "缪婷茹,赵龙豪,刘冰,张彦博,王红梅,李梦男",
+   "en": "央视网",
+   "area": "cn",
+   "category": "tv",
+   "section": "series",
+   "form": "电视剧",
+   "id": "serial:b68818cd29c771cd",
+   "episodes": [
+    {
+     "n": 1,
+     "page": "https://tv.cctv.com/2026/08/26/VIDEFTdpTJGwsGjAYL6Uyxrs260826.shtml",
+     "seconds": 2725,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 2,
+     "page": "https://tv.cctv.com/2026/07/09/VIDEaMHMsQ4j1ncCZaRr9hmc260709.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 3,
+     "page": "https://tv.cctv.com/2026/07/09/VIDEwFooEXrttYgBhIYMpFkM260709.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 4,
+     "page": "https://tv.cctv.com/2026/07/09/VIDEHjBuIsq9f2h2KUUBiV79260709.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 5,
+     "page": "https://tv.cctv.com/2026/07/09/VIDEVcEqIH59nKiJmXYVd8Cz260709.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 6,
+     "page": "https://tv.cctv.com/2026/07/09/VIDEYpQjwshYnOFXpurUZthl260709.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 7,
+     "page": "https://tv.cctv.com/2026/07/09/VIDE3pIOG1k04EW3BvEmKWO2260709.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 8,
+     "page": "https://tv.cctv.com/2026/07/09/VIDEvoRfzITpsCtK2yeJGCSD260709.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 9,
+     "page": "https://tv.cctv.com/2026/07/09/VIDECCrinjykfB97UDKdGad6260709.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 10,
+     "page": "https://tv.cctv.com/2026/07/09/VIDEp1xcNBOjdsjmLmbn6nR6260709.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 11,
+     "page": "https://tv.cctv.com/2026/07/09/VIDEWVN0l3LbSyrlujh9FWoq260709.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 12,
+     "page": "https://tv.cctv.com/2026/07/09/VIDERTEZu0uAAklLJXifrPQ7260709.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 13,
+     "page": "https://tv.cctv.com/2026/07/09/VIDEt2YDR5Hr5PwYnA4EK4JN260709.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 14,
+     "page": "https://tv.cctv.com/2026/07/09/VIDEbxUgHPp52U0RxFWzCRH7260709.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 15,
+     "page": "https://tv.cctv.com/2026/07/09/VIDEiFd4rb16vWuAsMgndBsD260709.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 16,
+     "page": "https://tv.cctv.com/2026/07/09/VIDEmpyTQBdyJ5ulty04mzwt260709.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 17,
+     "page": "https://tv.cctv.com/2026/07/09/VIDEHAHpkSQ0aQsa3DiTyZpQ260709.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 18,
+     "page": "https://tv.cctv.com/2026/07/09/VIDEw6XDBRiMdf4DfibimD5A260709.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 19,
+     "page": "https://tv.cctv.com/2026/07/09/VIDE7nKldbKCqoEMPVh1bNOx260709.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 20,
+     "page": "https://tv.cctv.com/2026/07/09/VIDEvwOqMvhr7R6CIZBcYOQO260709.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 21,
+     "page": "https://tv.cctv.com/2026/07/09/VIDEvdMvc4hg0R4sZdmyy44C260709.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 22,
+     "page": "https://tv.cctv.com/2026/07/09/VIDE46dC2Fu2KlVjqOJbNDUZ260709.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 23,
+     "page": "https://tv.cctv.com/2026/07/09/VIDELJ8AqVOCf6I43fjcS4dj260709.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 24,
+     "page": "https://tv.cctv.com/2026/08/26/VIDEtThUej22HHbGpbJfRlHS260826.shtml",
+     "seconds": 2637,
+     "width": 1280,
+     "height": 720
+    }
+   ],
+   "complete": true,
+   "latest": 24,
+   "sources": [
+    {
+     "page": "https://tv.cctv.com/2026/08/26/VIDEFTdpTJGwsGjAYL6Uyxrs260826.shtml",
+     "label": "央视网",
+     "url": "https://tv.cctv.com/2026/08/26/VIDEFTdpTJGwsGjAYL6Uyxrs260826.shtml",
+     "kind": "official",
+     "h": 720
+    }
+   ],
+   "duration": 2725,
+   "date": "2026-08-26",
+   "rank": null
+  },
+  {
+   "title": "加油！小茉",
+   "page": "https://tv.cctv.com/2026/01/15/VIDAnOgcONZXG1Yw9b0ANRGV260115.shtml",
+   "total": 32,
+   "image": "https://p4.img.cctvpic.com/fmspic/2026/11/15/cfa57240a1d14b59840708416ac3bf52-1.jpg",
+   "genre": "都市",
+   "note": "该剧讲述农村打工姑娘邱小茉与海归青年倪坤闪婚后，因丈夫意外离世陷入人生困境，怀孕的她被卷入倪家豪门纠纷，最终凭借善良与智慧化解家庭矛盾，带领众人走出阴霾的故事。剧中通过展现邱小茉面对遗产继承、家族误解等冲突时的成长历程，勾勒出都市励志情感脉络。",
+   "alias": "海陆,高仁,王茜,何明翰,瑛子,郭子渝",
+   "en": "央视网",
+   "area": "cn",
+   "category": "tv",
+   "section": "series",
+   "form": "电视剧",
+   "id": "serial:85caa87d89f2c644",
+   "episodes": [
+    {
+     "n": 1,
+     "page": "https://tv.cctv.com/2026/11/15/VIDEWJWtEIFUVklXDcD2eAM2261115.shtml",
+     "seconds": 2725,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 2,
+     "page": "https://tv.cctv.com/2026/11/15/VIDEv04Hl1Na2oNLGU29cZyy261115.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 3,
+     "page": "https://tv.cctv.com/2026/11/15/VIDEVsjfj88XWQLO4YYriFcZ261115.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 4,
+     "page": "https://tv.cctv.com/2026/11/15/VIDEIAi8u56xMomnz1zItlba261115.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 5,
+     "page": "https://tv.cctv.com/2026/11/15/VIDESkHpG5mv2aJ0lHo07sR2261115.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 6,
+     "page": "https://tv.cctv.com/2026/11/15/VIDEsFn1jM53A58KbyvbFniD261115.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 7,
+     "page": "https://tv.cctv.com/2026/11/15/VIDEMOoYmzEqS5j1gco37mVY261115.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 8,
+     "page": "https://tv.cctv.com/2026/11/15/VIDEPdbrzq3cymvLaLfAatG7261115.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 9,
+     "page": "https://tv.cctv.com/2026/11/15/VIDEchB1z5tBh5DltbVMIUIc261115.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 10,
+     "page": "https://tv.cctv.com/2026/11/15/VIDEeuaPS9aPf6BsO2bfeJLm261115.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 11,
+     "page": "https://tv.cctv.com/2026/11/15/VIDE80iXJ1PfteLFHntquJsB261115.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 12,
+     "page": "https://tv.cctv.com/2026/11/15/VIDETvki0BxXyCjCyrtUTSPt261115.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 13,
+     "page": "https://tv.cctv.com/2026/11/15/VIDEU97VHLJRXOLyGyNwcw7A261115.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 14,
+     "page": "https://tv.cctv.com/2026/11/15/VIDEtssI54T4CZMbN1rhhDnv261115.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 15,
+     "page": "https://tv.cctv.com/2026/11/15/VIDEkESOzVF6pDgmmyCPEUEd261115.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 16,
+     "page": "https://tv.cctv.com/2026/11/15/VIDEJJLoRtRR5SroAEj2GAhp261115.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 17,
+     "page": "https://tv.cctv.com/2026/11/15/VIDEB9CJCcPodmGHWtYIve4H261115.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 18,
+     "page": "https://tv.cctv.com/2026/11/15/VIDE13ok3Kbu0IEUzgisY9Wu261115.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 19,
+     "page": "https://tv.cctv.com/2026/11/15/VIDE7Blu7mtvt02rrF6gFg6O261115.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 20,
+     "page": "https://tv.cctv.com/2026/11/15/VIDEC2wUJpFC5lvrQ1P29OUc261115.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 21,
+     "page": "https://tv.cctv.com/2026/11/15/VIDE3RveRchkvHLvCUp0tUCl261115.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 22,
+     "page": "https://tv.cctv.com/2026/11/15/VIDEgoneeRrQNFerup4ETrin261115.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 23,
+     "page": "https://tv.cctv.com/2026/11/15/VIDET7qbSV2v0hzKntw1LYDy261115.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 24,
+     "page": "https://tv.cctv.com/2026/11/15/VIDExgwOQB6UFYb53QDQi2an261115.shtml",
+     "seconds": 2490,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 25,
+     "page": "https://tv.cctv.com/2026/11/15/VIDEpl0BTex1ogJiunHn35Mh261115.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 26,
+     "page": "https://tv.cctv.com/2026/11/15/VIDE1iqgS9B21qWEFtzGuoHv261115.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 27,
+     "page": "https://tv.cctv.com/2026/11/15/VIDE2C04yezmcATKTQI9JQII261115.shtml",
+     "seconds": 2490,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 28,
+     "page": "https://tv.cctv.com/2026/11/15/VIDEx68PmjfpIkxqk3DE28ri261115.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 29,
+     "page": "https://tv.cctv.com/2026/11/15/VIDEaxkdaBKV5ZzAIpNSLyJZ261115.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 30,
+     "page": "https://tv.cctv.com/2026/11/15/VIDENjZ9zt320zkKBIoFb53x261115.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 31,
+     "page": "https://tv.cctv.com/2026/11/15/VIDEMqK1aSRMgcme7EME0G2X261115.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 32,
+     "page": "https://tv.cctv.com/2026/11/15/VIDEhmZLfNMGjKk99nTsAsfb261115.shtml",
+     "seconds": 2636,
+     "width": 1280,
+     "height": 720
+    }
+   ],
+   "complete": true,
+   "latest": 32,
+   "sources": [
+    {
+     "page": "https://tv.cctv.com/2026/11/15/VIDEWJWtEIFUVklXDcD2eAM2261115.shtml",
+     "label": "央视网",
+     "url": "https://tv.cctv.com/2026/11/15/VIDEWJWtEIFUVklXDcD2eAM2261115.shtml",
+     "kind": "official",
+     "h": 720
+    }
+   ],
+   "duration": 2725,
+   "date": "2026-11-15",
+   "rank": null
+  },
+  {
+   "title": "人民的选择",
+   "page": "https://tv.cctv.com/2026/01/08/VIDA7f6tBh60pBlX0qTbWLo1260108.shtml",
+   "total": 26,
+   "image": "https://p5.img.cctvpic.com/fmspic/2026/08/31/ec1e3ca295f340d69b51bcf513217b87-1.jpg",
+   "genre": "革命",
+   "note": "该剧以1945年抗日战争胜利为背景，展现中国共产党领导人毛泽东、周恩来等与蒋介石集团展开重庆谈判、指挥解放军进行抢占东北、转战陕北、发起三大战役等历史进程，通过土地革命和发布\"五一口号\"等政策争取民众支持。",
+   "alias": "佟瑞欣,孙维民,张京生,郭连文,闻杰,王健",
+   "en": "央视网",
+   "area": "cn",
+   "category": "tv",
+   "section": "series",
+   "form": "电视剧",
+   "id": "serial:48c4b7558998d5e4",
+   "episodes": [
+    {
+     "n": 1,
+     "page": "https://tv.cctv.com/2026/08/31/VIDEwxCiF59ghdjffQ173e45260831.shtml",
+     "seconds": 2725,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 2,
+     "page": "https://tv.cctv.com/2026/05/07/VIDEyIOaAIDQ69OCMz9E1dvD260507.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 3,
+     "page": "https://tv.cctv.com/2026/05/07/VIDE3vGXBYluiEP65pG3R4Kj260507.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 4,
+     "page": "https://tv.cctv.com/2026/05/07/VIDELXUMw9YlYjWHqjNfCeLF260507.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 5,
+     "page": "https://tv.cctv.com/2026/05/07/VIDE8fplCAioPRSeiEwFamCb260507.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 6,
+     "page": "https://tv.cctv.com/2026/05/07/VIDEMiO28u2C9yh5b6jCzTPj260507.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 7,
+     "page": "https://tv.cctv.com/2026/05/07/VIDEW9A0CmoFsR1wB3xNMvOZ260507.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 8,
+     "page": "https://tv.cctv.com/2026/05/07/VIDEJf4gzwmuOU5NXbRNikM3260507.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 9,
+     "page": "https://tv.cctv.com/2026/05/07/VIDE05k8o9g27v9wkKk7TSyl260507.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 10,
+     "page": "https://tv.cctv.com/2026/05/07/VIDE3SXu67hhgHjDw2WkYd0t260507.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 11,
+     "page": "https://tv.cctv.com/2026/05/07/VIDEaw1BljSrneKRr57jNcJS260507.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 12,
+     "page": "https://tv.cctv.com/2026/05/07/VIDEapBgwOx1NrGylyD3q4E9260507.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 13,
+     "page": "https://tv.cctv.com/2026/05/07/VIDEeOvFoe3wqRHUJVPO61EG260507.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 14,
+     "page": "https://tv.cctv.com/2026/05/07/VIDEVwHrxYn4JuX2mfoL7ZuH260507.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 15,
+     "page": "https://tv.cctv.com/2026/05/07/VIDEuTWvpiCrTqtNcriLWtLb260507.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 16,
+     "page": "https://tv.cctv.com/2026/05/07/VIDEO4hL8wcQp78FPugh6q5w260507.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 17,
+     "page": "https://tv.cctv.com/2026/05/07/VIDEHuc2eF6t8Djcig7G8Zco260507.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 18,
+     "page": "https://tv.cctv.com/2026/05/07/VIDEZDq4ZTbrKpuqeVNN5X7K260507.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 19,
+     "page": "https://tv.cctv.com/2026/05/07/VIDEox8PdCRjbct26unvjUP7260507.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 20,
+     "page": "https://tv.cctv.com/2026/05/07/VIDEag8MG0MegnTn1xUTVXum260507.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 21,
+     "page": "https://tv.cctv.com/2026/05/07/VIDEMKYdWPkrMaP6K02HfPHV260507.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 22,
+     "page": "https://tv.cctv.com/2026/05/07/VIDEeydlxJchRLk87i8hI8Cl260507.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 23,
+     "page": "https://tv.cctv.com/2026/05/07/VIDESctbzfTAfq05u6MhcPHJ260507.shtml",
+     "seconds": 2491,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 24,
+     "page": "https://tv.cctv.com/2026/05/07/VIDEqLH5Hwg7yMOAT0GSfPXt260507.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 25,
+     "page": "https://tv.cctv.com/2026/05/07/VIDEOCUDhEX9r1iqRswBj11A260507.shtml",
+     "seconds": 2492,
+     "width": 1280,
+     "height": 720
+    },
+    {
+     "n": 26,
+     "page": "https://tv.cctv.com/2026/05/07/VIDE2zwtdwQe6FynsAJsOFTs260507.shtml",
+     "seconds": 2637,
+     "width": 1280,
+     "height": 720
+    }
+   ],
+   "complete": true,
+   "latest": 26,
+   "sources": [
+    {
+     "page": "https://tv.cctv.com/2026/08/31/VIDEwxCiF59ghdjffQ173e45260831.shtml",
+     "label": "央视网",
+     "url": "https://tv.cctv.com/2026/08/31/VIDEwxCiF59ghdjffQ173e45260831.shtml",
+     "kind": "official",
+     "h": 720
+    }
+   ],
+   "duration": 2725,
+   "date": "2026-05-07",
+   "rank": null
+  },
+  {
+   "title": "乡村探案 · 第 2 季",
+   "alias": "Mord mit Aussicht",
+   "topic": "Mord mit Aussicht",
+   "area": "world",
+   "section": "series",
+   "category": "tv",
+   "id": "ard:70d144a7423ba8a7",
+   "genre": "德语原声",
+   "form": "剧集",
+   "en": "Mord mit Aussicht",
+   "note": "德国公共广播 · 德语原声",
+   "image": "",
+   "total": 13,
+   "date": "2026-03-13",
+   "episodes": [
+    {
+     "n": 1,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMDQ5MGQ3MmYtNDQ4Ni00NDE4LTg0YzYtOTgzMmU2YTRlNTNh",
+     "seconds": 2685,
+     "source": {
+      "label": "WDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMDQ5MGQ3MmYtNDQ4Ni00NDE4LTg0YzYtOTgzMmU2YTRlNTNh",
+      "url": "https://wdr-progressive.ard-mcdn.de/media/p/public/weltweit/2026/09/30/a326ad0c-f849-406d-af00-57afcfc289f2/a326ad0c-f849-406d-af00-57afcfc289f2_AVC-1080.mp4",
+      "kind": "video",
+      "expected": 2685
+     },
+     "name": "Folge 14: Die Venus von Hengasch",
+     "date": "2025-11-07",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 2,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtZTdjZjc3MTktYTk0Mi00NTQxLWIyNzAtMzNkODgzMzI1YTZm",
+     "seconds": 2685,
+     "source": {
+      "label": "WDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtZTdjZjc3MTktYTk0Mi00NTQxLWIyNzAtMzNkODgzMzI1YTZm",
+      "url": "https://wdr-progressive.ard-mcdn.de/media/p/public/weltweit/2026/09/30/af7cfe47-435e-4b53-a577-e1e7e425aa16/af7cfe47-435e-4b53-a577-e1e7e425aa16_AVC-1080.mp4",
+      "kind": "video",
+      "expected": 2685
+     },
+     "name": "Folge 15: Terror in Hengasch",
+     "date": "2025-11-14",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 3,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYTU5MGNjZTgtODAzYi00ZTJmLTk3YjEtNjk0YmI2M2YzYWIz",
+     "seconds": 2670,
+     "source": {
+      "label": "WDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYTU5MGNjZTgtODAzYi00ZTJmLTk3YjEtNjk0YmI2M2YzYWIz",
+      "url": "https://wdr-progressive.ard-mcdn.de/media/p/public/weltweit/2026/09/30/863fc929-2bd0-4c13-bb77-9b4d7d7207ae/863fc929-2bd0-4c13-bb77-9b4d7d7207ae_AVC-1080.mp4",
+      "kind": "video",
+      "expected": 2670
+     },
+     "name": "Folge 16: Und ewig singt das Blaukehlchen",
+     "date": "2025-11-21",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 4,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtY2U2Y2I1NDUtZDY3MS00OGUzLWE5YWYtZmU4ODExNjAyYmEx",
+     "seconds": 2670,
+     "source": {
+      "label": "WDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtY2U2Y2I1NDUtZDY3MS00OGUzLWE5YWYtZmU4ODExNjAyYmEx",
+      "url": "https://wdr-progressive.ard-mcdn.de/media/p/public/weltweit/2026/09/30/e3102a31-6207-45dd-b6c5-291a0ab8ca5f/e3102a31-6207-45dd-b6c5-291a0ab8ca5f_AVC-1080.mp4",
+      "kind": "video",
+      "expected": 2670
+     },
+     "name": "Folge 17: Henghasch",
+     "date": "2025-11-28",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 5,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOGYxYTE1MjAtNjQ1OC00NGYzLTlmMGItZThlNDQ1NGU4YjUz",
+     "seconds": 2670,
+     "source": {
+      "label": "WDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOGYxYTE1MjAtNjQ1OC00NGYzLTlmMGItZThlNDQ1NGU4YjUz",
+      "url": "https://wdr-progressive.ard-mcdn.de/media/p/public/weltweit/2026/09/30/92323807-d3af-4f44-a1df-dfcc4ba9d151/92323807-d3af-4f44-a1df-dfcc4ba9d151_AVC-1080.mp4",
+      "kind": "video",
+      "expected": 2670
+     },
+     "name": "Folge 18: Scharfe Bräute, ganze Kerle",
+     "date": "2026-01-10",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 6,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtZTg2ODMyNjAtNzA0Ni00NWViLWI4YWMtMGZiYmRiYWNjMzg5",
+     "seconds": 2670,
+     "source": {
+      "label": "WDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtZTg2ODMyNjAtNzA0Ni00NWViLWI4YWMtMGZiYmRiYWNjMzg5",
+      "url": "https://wdr-progressive.ard-mcdn.de/media/p/public/weltweit/2026/09/30/4c346bd0-8e4c-4328-b47a-86b44b0c253e/4c346bd0-8e4c-4328-b47a-86b44b0c253e_AVC-1080.mp4",
+      "kind": "video",
+      "expected": 2670
+     },
+     "name": "Folge 19: Saftladen",
+     "date": "2026-01-10",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 7,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMmRkNzc3YmUtZDhkYy00ZTU2LTkyZGUtZTNkYzAxYTA0NjMx",
+     "seconds": 2685,
+     "source": {
+      "label": "WDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMmRkNzc3YmUtZDhkYy00ZTU2LTkyZGUtZTNkYzAxYTA0NjMx",
+      "url": "https://wdr-progressive.ard-mcdn.de/media/p/public/weltweit/2026/09/30/8e162289-7e1f-4cda-8ac1-7d071e41165c/8e162289-7e1f-4cda-8ac1-7d071e41165c_AVC-1080.mp4",
+      "kind": "video",
+      "expected": 2685
+     },
+     "name": "Folge 20: Waldhaus Amore",
+     "date": "2026-01-16",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 8,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMzQ5Y2IwNTYtZmU1My00YWVlLTkyMjAtNzE0NDlkMGMxMTlj",
+     "seconds": 2685,
+     "source": {
+      "label": "WDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMzQ5Y2IwNTYtZmU1My00YWVlLTkyMjAtNzE0NDlkMGMxMTlj",
+      "url": "https://wdr-progressive.ard-mcdn.de/media/p/public/weltweit/2026/09/30/72669337-1f3a-481d-befd-d001b176d23b/72669337-1f3a-481d-befd-d001b176d23b_AVC-1080.mp4",
+      "kind": "video",
+      "expected": 2685
+     },
+     "name": "Folge 21: Die Saat des Bösen",
+     "date": "2026-01-23",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 9,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOGRhYjgxNGUtYjU2NS00N2I5LWJlZjEtMjJhYmY3NDMyYmQ1",
+     "seconds": 2685,
+     "source": {
+      "label": "WDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOGRhYjgxNGUtYjU2NS00N2I5LWJlZjEtMjJhYmY3NDMyYmQ1",
+      "url": "https://wdr-progressive.ard-mcdn.de/media/p/public/weltweit/2026/09/30/46bb0b79-6ee5-4c61-b788-ba8f541ac9c4/46bb0b79-6ee5-4c61-b788-ba8f541ac9c4_AVC-1080.mp4",
+      "kind": "video",
+      "expected": 2685
+     },
+     "name": "Folge 22: Tod am 18. Loch",
+     "date": "2023-12-12",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 10,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMmFiZmIxYjQtMGFlMy00ZGIwLWI4YWItMzViYmFjNGI1NDJl",
+     "seconds": 2910,
+     "source": {
+      "label": "WDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMmFiZmIxYjQtMGFlMy00ZGIwLWI4YWItMzViYmFjNGI1NDJl",
+      "url": "https://wdr-progressive.ard-mcdn.de/media/p/public/weltweit/2026/09/30/db682dec-bb2c-4726-81c9-ce4f822e26c8/db682dec-bb2c-4726-81c9-ce4f822e26c8_AVC-1080.mp4",
+      "kind": "video",
+      "expected": 2910
+     },
+     "name": "Folge 23: Das nennt man Camping ",
+     "date": "2026-02-20",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 11,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMDc4NWVlZWYtMGE0MC00OGIxLWE0M2MtZTk5NTE2MTA0MzNm",
+     "seconds": 2685,
+     "source": {
+      "label": "WDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMDc4NWVlZWYtMGE0MC00OGIxLWE0M2MtZTk5NTE2MTA0MzNm",
+      "url": "https://wdr-progressive.ard-mcdn.de/media/p/public/weltweit/2026/09/30/501b7340-2cb6-45d5-960f-c58a972b9422/501b7340-2cb6-45d5-960f-c58a972b9422_AVC-1080.mp4",
+      "kind": "video",
+      "expected": 2685
+     },
+     "name": "Folge 24: Ein krummer Hund ",
+     "date": "2023-12-01",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 12,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYzgyNDI5ZjItNzY0My00MDQyLWFiZGEtNjhjYzA0ZmVmNjMx",
+     "seconds": 2700,
+     "source": {
+      "label": "WDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYzgyNDI5ZjItNzY0My00MDQyLWFiZGEtNjhjYzA0ZmVmNjMx",
+      "url": "https://wdr-progressive.ard-mcdn.de/media/p/public/weltweit/2026/09/30/855ac786-d21c-4eba-a508-c5a9d4fd2b21/855ac786-d21c-4eba-a508-c5a9d4fd2b21_AVC-1080.mp4",
+      "kind": "video",
+      "expected": 2700
+     },
+     "name": "Folge 25: Der Antrag",
+     "date": "2023-12-04",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 13,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOGJjOTU1NjUtYzQwMS00YzI1LThlOWEtNDRkZGU0ZDNkYjgw",
+     "seconds": 2700,
+     "source": {
+      "label": "WDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOGJjOTU1NjUtYzQwMS00YzI1LThlOWEtNDRkZGU0ZDNkYjgw",
+      "url": "https://wdr-progressive.ard-mcdn.de/media/p/public/weltweit/2026/09/30/b7cafbd5-c529-47c5-b537-eb08113073b3/b7cafbd5-c529-47c5-b537-eb08113073b3_AVC-1080.mp4",
+      "kind": "video",
+      "expected": 2700
+     },
+     "name": "Folge 26: Der Schandbaum ",
+     "date": "2026-03-13",
+     "height": 1080,
+     "width": 1920
+    }
+   ],
+   "complete": true,
+   "latest": 13,
+   "sources": [
+    {
+     "label": "WDR",
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMDQ5MGQ3MmYtNDQ4Ni00NDE4LTg0YzYtOTgzMmU2YTRlNTNh",
+     "url": "https://wdr-progressive.ard-mcdn.de/media/p/public/weltweit/2026/09/30/a326ad0c-f849-406d-af00-57afcfc289f2/a326ad0c-f849-406d-af00-57afcfc289f2_AVC-1080.mp4",
+     "kind": "video",
+     "expected": 2685
+    }
+   ],
+   "duration": 2685
+  },
+  {
+   "title": "乡村探案 · 第 1 季",
+   "alias": "Mord mit Aussicht",
+   "topic": "Mord mit Aussicht",
+   "area": "world",
+   "section": "series",
+   "category": "tv",
+   "id": "ard:fd2f930dfa28cf8a",
+   "genre": "德语原声",
+   "form": "剧集",
+   "en": "Mord mit Aussicht",
+   "note": "德国公共广播 · 德语原声",
+   "image": "",
+   "total": 13,
+   "date": "2026-02-13",
+   "episodes": [
+    {
+     "n": 1,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOGQ5MjY1NjItYWMyNi00OGQ3LTk5ZmYtMTBlY2E4OGY0YmQ3",
+     "seconds": 2841,
+     "source": {
+      "label": "WDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOGQ5MjY1NjItYWMyNi00OGQ3LTk5ZmYtMTBlY2E4OGY0YmQ3",
+      "url": "https://wdr-progressive.ard-mcdn.de/media/p/public/weltweit/2026/09/30/1a69d71f-7cbb-4a93-8c6c-bbd7094afee4/1a69d71f-7cbb-4a93-8c6c-bbd7094afee4_AVC-1080.mp4",
+      "kind": "video",
+      "expected": 2841
+     },
+     "name": "Folge 1: Ausgerechnet Eifel",
+     "date": "2026-02-12",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 2,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMzljNDcyOWItMTBhYi00MDEyLWJjYmEtZjg2ZjU5YzAwYTk3",
+     "seconds": 2853,
+     "source": {
+      "label": "WDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMzljNDcyOWItMTBhYi00MDEyLWJjYmEtZjg2ZjU5YzAwYTk3",
+      "url": "https://wdr-progressive.ard-mcdn.de/media/p/public/weltweit/2026/09/29/769b5b4e-c787-4d6f-a98e-440db87c56a3/769b5b4e-c787-4d6f-a98e-440db87c56a3_AVC-1080.mp4",
+      "kind": "video",
+      "expected": 2853
+     },
+     "name": "Folge 2: Vatertag",
+     "date": "2026-02-12",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 3,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtZWNjZjNiNmMtZTYwZi00N2E2LWI4N2MtODY1MGM1YWMzNWQ0",
+     "seconds": 2853,
+     "source": {
+      "label": "WDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtZWNjZjNiNmMtZTYwZi00N2E2LWI4N2MtODY1MGM1YWMzNWQ0",
+      "url": "https://wdr-progressive.ard-mcdn.de/media/p/public/weltweit/2026/09/30/d134e134-0b6c-4c39-b68f-4b397f64bee2/d134e134-0b6c-4c39-b68f-4b397f64bee2_AVC-1080.mp4",
+      "kind": "video",
+      "expected": 2853
+     },
+     "name": "Folge 3: Fingerübungen",
+     "date": "2026-02-12",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 4,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtZjNhMjI4YjAtMzQ4MC00NTQ0LWIyMzUtOTA4MTZiYWU0MTcz",
+     "seconds": 2850,
+     "source": {
+      "label": "WDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtZjNhMjI4YjAtMzQ4MC00NTQ0LWIyMzUtOTA4MTZiYWU0MTcz",
+      "url": "https://wdr-progressive.ard-mcdn.de/media/p/public/weltweit/2026/09/30/9702dd70-31e5-4a0b-b44b-da1f8ef82b79/9702dd70-31e5-4a0b-b44b-da1f8ef82b79_AVC-1080.mp4",
+      "kind": "video",
+      "expected": 2850
+     },
+     "name": "Folge 4: Marienfeuer",
+     "date": "2026-02-12",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 5,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMzJhNDJkNmItOGZkOC00ZThiLTg0YzItYWUxMmM0NDEwNWIx",
+     "seconds": 2822,
+     "source": {
+      "label": "WDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtMzJhNDJkNmItOGZkOC00ZThiLTg0YzItYWUxMmM0NDEwNWIx",
+      "url": "https://wdr-progressive.ard-mcdn.de/media/p/public/weltweit/2026/09/30/a87ba8b7-9b9d-49a4-8be4-c5b7f74a6d58/a87ba8b7-9b9d-49a4-8be4-c5b7f74a6d58_AVC-1080.mp4",
+      "kind": "video",
+      "expected": 2822
+     },
+     "name": "Folge 5: Waldeslust",
+     "date": "2026-02-12",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 6,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYWFlMzRiMjUtMWUwOS00MmU3LTk2NzMtOWJjNDRlNDU1NjE3",
+     "seconds": 2850,
+     "source": {
+      "label": "WDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYWFlMzRiMjUtMWUwOS00MmU3LTk2NzMtOWJjNDRlNDU1NjE3",
+      "url": "https://wdr-progressive.ard-mcdn.de/media/p/public/weltweit/2026/09/30/88153793-1064-4ed1-92db-9f1e8210f250/88153793-1064-4ed1-92db-9f1e8210f250_AVC-1080.mp4",
+      "kind": "video",
+      "expected": 2850
+     },
+     "name": "Folge 6: Tödliche Nachbarschaft",
+     "date": "2026-02-12",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 7,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtZjdiMmY2OTUtMmE3Ni00ZTk4LWEzNmQtNWEyNDQwZTIwYzdm",
+     "seconds": 2917,
+     "source": {
+      "label": "WDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtZjdiMmY2OTUtMmE3Ni00ZTk4LWEzNmQtNWEyNDQwZTIwYzdm",
+      "url": "https://wdr-progressive.ard-mcdn.de/media/p/public/weltweit/2026/09/30/d5a3cfa0-8964-4082-b2e0-48027df13a60/d5a3cfa0-8964-4082-b2e0-48027df13a60_AVC-1080.mp4",
+      "kind": "video",
+      "expected": 2917
+     },
+     "name": "Folge 7: Blutende Herzen",
+     "date": "2026-02-12",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 8,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtZWI5OTA4MjQtYzZhOS00NDYzLWFhY2UtMGI4MzhlNTllYjAz",
+     "seconds": 2899,
+     "source": {
+      "label": "WDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtZWI5OTA4MjQtYzZhOS00NDYzLWFhY2UtMGI4MzhlNTllYjAz",
+      "url": "https://wdr-progressive.ard-mcdn.de/media/p/public/weltweit/2026/09/30/e432d52b-58f7-4a14-8236-3cb1ea936cd1/e432d52b-58f7-4a14-8236-3cb1ea936cd1_AVC-1080.mp4",
+      "kind": "video",
+      "expected": 2899
+     },
+     "name": "Folge 8: Sonne, Mord und Sterne",
+     "date": "2026-02-13",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 9,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYWQ3YjZmMmItM2M2Zi00ZGQ5LWE1N2QtM2UyZmY2YzBkNDkz",
+     "seconds": 2890,
+     "source": {
+      "label": "WDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYWQ3YjZmMmItM2M2Zi00ZGQ5LWE1N2QtM2UyZmY2YzBkNDkz",
+      "url": "https://wdr-progressive.ard-mcdn.de/media/p/public/weltweit/2026/09/30/5f59ea2b-bde9-458a-8f7c-5ed828a1b474/5f59ea2b-bde9-458a-8f7c-5ed828a1b474_AVC-1080.mp4",
+      "kind": "video",
+      "expected": 2890
+     },
+     "name": "Folge 9: Spätlese",
+     "date": "2026-02-13",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 10,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYTUwZThjODUtOTgxYi00MmIzLTk2MmItYWMwZmQzOGZjOThk",
+     "seconds": 2896,
+     "source": {
+      "label": "WDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYTUwZThjODUtOTgxYi00MmIzLTk2MmItYWMwZmQzOGZjOThk",
+      "url": "https://wdr-progressive.ard-mcdn.de/media/p/public/weltweit/2026/09/30/60cba5fc-2168-4b55-a52b-cf23137d725d/60cba5fc-2168-4b55-a52b-cf23137d725d_AVC-1080.mp4",
+      "kind": "video",
+      "expected": 2896
+     },
+     "name": "Folge 10: Walzing Mathilde",
+     "date": "2026-02-13",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 11,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYTQyNWMwYTAtYjFhNi00MDU2LWI5OWEtZWUyYTNkZTcwNWU2",
+     "seconds": 2895,
+     "source": {
+      "label": "WDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtYTQyNWMwYTAtYjFhNi00MDU2LWI5OWEtZWUyYTNkZTcwNWU2",
+      "url": "https://wdr-progressive.ard-mcdn.de/media/p/public/weltweit/2026/09/30/d4b5fc51-f8c2-41ed-9617-f1d062c7177d/d4b5fc51-f8c2-41ed-9617-f1d062c7177d_AVC-1080.mp4",
+      "kind": "video",
+      "expected": 2895
+     },
+     "name": "Folge 11: Tödlicher Lehrstoff",
+     "date": "2026-02-13",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 12,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtNTUwNzAzOTEtNmZhMi00MWQ1LTkyNDgtYmVkNmUxMzhiNDBm",
+     "seconds": 2887,
+     "source": {
+      "label": "WDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtNTUwNzAzOTEtNmZhMi00MWQ1LTkyNDgtYmVkNmUxMzhiNDBm",
+      "url": "https://wdr-progressive.ard-mcdn.de/media/p/public/weltweit/2026/09/30/50dfabd5-512c-4350-8a98-ecd9cb61495a/50dfabd5-512c-4350-8a98-ecd9cb61495a_AVC-1080.mp4",
+      "kind": "video",
+      "expected": 2887
+     },
+     "name": "Folge 12: Mikado",
+     "date": "2026-02-13",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 13,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtNThhMzFlMjQtNzNmMC00N2YwLWJkMWEtYmM1ZTFiNGQ4NmNj",
+     "seconds": 2837,
+     "source": {
+      "label": "WDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtNThhMzFlMjQtNzNmMC00N2YwLWJkMWEtYmM1ZTFiNGQ4NmNj",
+      "url": "https://wdr-progressive.ard-mcdn.de/media/p/public/weltweit/2026/09/30/608dc9ce-88ab-4a47-aa22-a87526af0944/608dc9ce-88ab-4a47-aa22-a87526af0944_AVC-1080.mp4",
+      "kind": "video",
+      "expected": 2837
+     },
+     "name": "Folge 13: Nach sechs im Zoo",
+     "date": "2026-02-13",
+     "height": 1080,
+     "width": 1920
+    }
+   ],
+   "complete": true,
+   "latest": 13,
+   "sources": [
+    {
+     "label": "WDR",
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtOGQ5MjY1NjItYWMyNi00OGQ3LTk5ZmYtMTBlY2E4OGY0YmQ3",
+     "url": "https://wdr-progressive.ard-mcdn.de/media/p/public/weltweit/2026/09/30/1a69d71f-7cbb-4a93-8c6c-bbd7094afee4/1a69d71f-7cbb-4a93-8c6c-bbd7094afee4_AVC-1080.mp4",
+     "kind": "video",
+     "expected": 2841
+    }
+   ],
+   "duration": 2841
+  },
+  {
+   "title": "房车改造记 · 第 2 季",
+   "alias": "XXL Camper",
+   "topic": "XXL Camper",
+   "area": "world",
+   "section": "series",
+   "category": "tv",
+   "id": "ard:449880e5f5dd66f1",
+   "genre": "德语原声",
+   "form": "剧集",
+   "en": "XXL Camper",
+   "note": "德国公共广播 · 德语原声",
+   "image": "",
+   "total": 0,
+   "date": "2026-12-15",
+   "episodes": [
+    {
+     "n": 1,
+     "page": "https://www.ardmediathek.de/video/MGQ0YWZiMTQtMzZhZC00NzczLThiZWItYjAxNjllM2VmZDUw",
+     "seconds": 2581,
+     "source": {
+      "label": "HR",
+      "page": "https://www.ardmediathek.de/video/MGQ0YWZiMTQtMzZhZC00NzczLThiZWItYjAxNjllM2VmZDUw",
+      "url": "https://hr-progressive.ard-mcdn.de/odinson/xxl-camper-die-wohnmobil-schrauber/SVID-ADD8E6A2-2D5C-4142-80C8-6DAE9E090DB5/0d4afb14-36ad-4773-8beb-b0169e3efd50/0232888_sendeton_1920x1080-50p-5000kbit.mp4",
+      "kind": "video",
+      "expected": 2581
+     },
+     "name": "Montagsblues trifft Redeschwall",
+     "date": "2026-12-01",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 2,
+     "page": "https://www.ardmediathek.de/video/NmI4NjMzYTktNTVjNi00MTFhLWJlOWUtY2JkMjMwZDUwY2Ni",
+     "seconds": 2603,
+     "source": {
+      "label": "HR",
+      "page": "https://www.ardmediathek.de/video/NmI4NjMzYTktNTVjNi00MTFhLWJlOWUtY2JkMjMwZDUwY2Ni",
+      "url": "https://hr-progressive.ard-mcdn.de/odinson/xxl-camper-die-wohnmobil-schrauber/SVID-D4E2740B-A6DB-4534-AE75-E7DF8A2B9B5A/6b8633a9-55c6-411a-be9e-cbd230d50ccb/0232889_sendeton_1920x1080-50p-5000kbit.mp4",
+      "kind": "video",
+      "expected": 2603
+     },
+     "name": "Geplatzter Motor und Witeks Angst vor Flecken ",
+     "date": "2026-12-01",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 3,
+     "page": "https://www.ardmediathek.de/video/YWI1ODg5ZmUtYjEwOS00OGVhLThiOTgtYWI5ZjMyYmI1MWM2",
+     "seconds": 2558,
+     "source": {
+      "label": "HR",
+      "page": "https://www.ardmediathek.de/video/YWI1ODg5ZmUtYjEwOS00OGVhLThiOTgtYWI5ZjMyYmI1MWM2",
+      "url": "https://hr-progressive.ard-mcdn.de/odinson/xxl-camper-die-wohnmobil-schrauber/SVID-00A63D21-8DE5-4B0E-90CB-B04A884C2187/ab5889fe-b109-48ea-8b98-ab9f32bb51c6/0233027_sendeton_1920x1080-50p-5000kbit.mp4",
+      "kind": "video",
+      "expected": 2558
+     },
+     "name": "Wem gehört der Trabbi, wem gehört der Bentley?",
+     "date": "2026-12-08",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 4,
+     "page": "https://www.ardmediathek.de/video/OWJhZjhhMDEtZGE0ZS00YWY2LTljM2UtZWQzNDY3NjkxMDhl",
+     "seconds": 2626,
+     "source": {
+      "label": "HR",
+      "page": "https://www.ardmediathek.de/video/OWJhZjhhMDEtZGE0ZS00YWY2LTljM2UtZWQzNDY3NjkxMDhl",
+      "url": "https://hr-progressive.ard-mcdn.de/odinson/xxl-camper-die-wohnmobil-schrauber/SVID-17016055-C2B1-492D-85C6-6A400B44770E/9baf8a01-da4e-4af6-9c3e-ed346769108e/0233028_sendeton_1920x1080-50p-5000kbit.mp4",
+      "kind": "video",
+      "expected": 2626
+     },
+     "name": "Aktshooting in coolen Vintage-Campern",
+     "date": "2026-12-08",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 5,
+     "page": "https://www.ardmediathek.de/video/YTkxZjM5MDUtNDdiMi00ZGFiLWI5YTMtMmMxZjE3NmMzYWI1",
+     "seconds": 2583,
+     "source": {
+      "label": "HR",
+      "page": "https://www.ardmediathek.de/video/YTkxZjM5MDUtNDdiMi00ZGFiLWI5YTMtMmMxZjE3NmMzYWI1",
+      "url": "https://hr-progressive.ard-mcdn.de/odinson/xxl-camper-die-wohnmobil-schrauber/SVID-AF1BBD69-93B9-4577-9825-91E031F5BA8E/a91f3905-47b2-4dab-b9a3-2c1f176c3ab5/0233138_sendeton_1920x1080-50p-5000kbit.mp4",
+      "kind": "video",
+      "expected": 2583
+     },
+     "name": "Dicke Luft vor dem großen Firmen-Fest",
+     "date": "2026-12-15",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 6,
+     "page": "https://www.ardmediathek.de/video/OTdkZWQ3YWQtOTE0Yi00ZGFkLWFkMzAtNDUyYTVkZGU1ZDgz",
+     "seconds": 2556,
+     "source": {
+      "label": "HR",
+      "page": "https://www.ardmediathek.de/video/OTdkZWQ3YWQtOTE0Yi00ZGFkLWFkMzAtNDUyYTVkZGU1ZDgz",
+      "url": "https://hr-progressive.ard-mcdn.de/odinson/xxl-camper-die-wohnmobil-schrauber/SVID-B4031711-E85F-4523-9B57-F0E9B2C09E3A/97ded7ad-914b-4dad-ad30-452a5dde5d83/0233139_sendeton_1920x1080-50p-5000kbit.mp4",
+      "kind": "video",
+      "expected": 2556
+     },
+     "name": "Das große Firmenfest mit Bremsencheck, Weißwurst und Blues-Band",
+     "date": "2026-12-15",
+     "height": 1080,
+     "width": 1920
+    }
+   ],
+   "complete": false,
+   "latest": 6,
+   "sources": [
+    {
+     "label": "HR",
+     "page": "https://www.ardmediathek.de/video/MGQ0YWZiMTQtMzZhZC00NzczLThiZWItYjAxNjllM2VmZDUw",
+     "url": "https://hr-progressive.ard-mcdn.de/odinson/xxl-camper-die-wohnmobil-schrauber/SVID-ADD8E6A2-2D5C-4142-80C8-6DAE9E090DB5/0d4afb14-36ad-4773-8beb-b0169e3efd50/0232888_sendeton_1920x1080-50p-5000kbit.mp4",
+     "kind": "video",
+     "expected": 2581
+    }
+   ],
+   "duration": 2581
+  },
+  {
+   "title": "排雷潜水员 · 第 2 季",
+   "alias": "Minentaucher",
+   "topic": "Minentaucher",
+   "area": "world",
+   "section": "series",
+   "category": "tv",
+   "id": "ard:c8297fccb275e909",
+   "genre": "德语原声",
+   "form": "剧集",
+   "en": "Minentaucher",
+   "note": "德国公共广播 · 德语原声",
+   "image": "",
+   "total": 0,
+   "date": "2026-12-16",
+   "episodes": [
+    {
+     "n": 1,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL25kci5kZS9lODI5ZGRlZS1lMWNjLTQwZWUtOTQwNC00YjZhZjFjODJmYzI",
+     "seconds": 2330,
+     "source": {
+      "label": "NDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL25kci5kZS9lODI5ZGRlZS1lMWNjLTQwZWUtOTQwNC00YjZhZjFjODJmYzI",
+      "url": "https://ndr-progressive.ard-mcdn.de/progressive/2026/1214/TV-20261214-1143-3100.1080.mp4",
+      "kind": "video",
+      "expected": 2330
+     },
+     "name": "An scharfer Munition",
+     "date": "2026-12-14",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 2,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL25kci5kZS8wNDZmYzU5Yy1jMmE3LTRiMmMtOWVkNi02YWMwYTkwODA2MjI",
+     "seconds": 1990,
+     "source": {
+      "label": "NDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL25kci5kZS8wNDZmYzU5Yy1jMmE3LTRiMmMtOWVkNi02YWMwYTkwODA2MjI",
+      "url": "https://ndr-progressive.ard-mcdn.de/progressive/2026/1210/TV-20261210-1505-2200.1080.mp4",
+      "kind": "video",
+      "expected": 1990
+     },
+     "name": "In der Verantwortung",
+     "date": "2026-12-15",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 3,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL25kci5kZS9kMjY5OWE0Yi02NmQxLTQ3ZTMtYTQwNS1hYzIzZTNmODk3Mzk",
+     "seconds": 2172,
+     "source": {
+      "label": "NDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL25kci5kZS9kMjY5OWE0Yi02NmQxLTQ3ZTMtYTQwNS1hYzIzZTNmODk3Mzk",
+      "url": "https://ndr-progressive.ard-mcdn.de/progressive/2026/1210/TV-20261210-1507-5700.1080.mp4",
+      "kind": "video",
+      "expected": 2172
+     },
+     "name": "Richtung Hormus",
+     "date": "2026-12-16",
+     "height": 1080,
+     "width": 1920
+    }
+   ],
+   "complete": false,
+   "latest": 3,
+   "sources": [
+    {
+     "label": "NDR",
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL25kci5kZS9lODI5ZGRlZS1lMWNjLTQwZWUtOTQwNC00YjZhZjFjODJmYzI",
+     "url": "https://ndr-progressive.ard-mcdn.de/progressive/2026/1214/TV-20261214-1143-3100.1080.mp4",
+     "kind": "video",
+     "expected": 2330
+    }
+   ],
+   "duration": 2330
+  },
+  {
+   "title": "排雷潜水员 · 第 1 季",
+   "alias": "Minentaucher",
+   "topic": "Minentaucher",
+   "area": "world",
+   "section": "series",
+   "category": "tv",
+   "id": "ard:bdeb3b107169962d",
+   "genre": "德语原声",
+   "form": "剧集",
+   "en": "Minentaucher",
+   "note": "德国公共广播 · 德语原声",
+   "image": "",
+   "total": 0,
+   "date": "2025-12-19",
+   "episodes": [
+    {
+     "n": 1,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL25kci5kZS8zZWZlNDI1NS05NjgwLTRiM2ItYWM0OS0xMTFlYjc2OTAyZWY",
+     "seconds": 2659,
+     "source": {
+      "label": "NDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL25kci5kZS8zZWZlNDI1NS05NjgwLTRiM2ItYWM0OS0xMTFlYjc2OTAyZWY",
+      "url": "https://ndr-progressive.ard-mcdn.de/progressive/2025/1217/TV-20251217-1243-3300.1080.mp4",
+      "kind": "video",
+      "expected": 2659
+     },
+     "name": "Luftanhalten bis ans Limit",
+     "date": "2025-12-19",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 2,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL25kci5kZS8yOTdlMzEyYi1jMjI5LTRlMWMtYjYwNi05M2MwOTI5MzZhZDk",
+     "seconds": 1905,
+     "source": {
+      "label": "NDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL25kci5kZS8yOTdlMzEyYi1jMjI5LTRlMWMtYjYwNi05M2MwOTI5MzZhZDk",
+      "url": "https://ndr-progressive.ard-mcdn.de/progressive/2025/1217/TV-20251217-1244-1700.1080.mp4",
+      "kind": "video",
+      "expected": 1905
+     },
+     "name": "Feuertaufe in der Ostsee",
+     "date": "2025-12-19",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 3,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL25kci5kZS80ZjkzNjYzOS1iMWZiLTRlNzEtOWFhYi03M2I2ODgxMmI4ZmI",
+     "seconds": 2266,
+     "source": {
+      "label": "NDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL25kci5kZS80ZjkzNjYzOS1iMWZiLTRlNzEtOWFhYi03M2I2ODgxMmI4ZmI",
+      "url": "https://ndr-progressive.ard-mcdn.de/progressive/2025/1217/TV-20251217-1245-3100.1080.mp4",
+      "kind": "video",
+      "expected": 2266
+     },
+     "name": "Gewaltmarsch durch Wald und Wasser",
+     "date": "2025-12-19",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 4,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL25kci5kZS8zOTQyNDA5ZS0yYWMyLTQzMmMtODg1YS0wZTVmMDE4ZDcwMmI",
+     "seconds": 2188,
+     "source": {
+      "label": "NDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL25kci5kZS8zOTQyNDA5ZS0yYWMyLTQzMmMtODg1YS0wZTVmMDE4ZDcwMmI",
+      "url": "https://ndr-progressive.ard-mcdn.de/progressive/2025/1217/TV-20251217-1303-2600.1080.mp4",
+      "kind": "video",
+      "expected": 2188
+     },
+     "name": "Prüfung im Tieftauchtopf der Bundeswehr",
+     "date": "2025-12-19",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 5,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL25kci5kZS8wOWViMjNhYS1hNDU4LTQ2MjAtODkzZS1kNGEwY2M1MDFhMTU",
+     "seconds": 2430,
+     "source": {
+      "label": "NDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL25kci5kZS8wOWViMjNhYS1hNDU4LTQ2MjAtODkzZS1kNGEwY2M1MDFhMTU",
+      "url": "https://ndr-progressive.ard-mcdn.de/progressive/2025/1217/TV-20251217-1309-0400.1080.mp4",
+      "kind": "video",
+      "expected": 2430
+     },
+     "name": "Dauerstress auf See – Teamprüfung im Alltag der Marine",
+     "date": "2025-12-19",
+     "height": 1080,
+     "width": 1920
+    },
+    {
+     "n": 6,
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL25kci5kZS85ZTkwYWUyMC02ZjAzLTQzYWMtYTc4Zi04ZGE2ZDQwYTRhNmM",
+     "seconds": 2447,
+     "source": {
+      "label": "NDR",
+      "page": "https://www.ardmediathek.de/video/Y3JpZDovL25kci5kZS85ZTkwYWUyMC02ZjAzLTQzYWMtYTc4Zi04ZGE2ZDQwYTRhNmM",
+      "url": "https://ndr-progressive.ard-mcdn.de/progressive/2025/1218/TV-20251218-0910-2300.1080.mp4",
+      "kind": "video",
+      "expected": 2447
+     },
+     "name": "Die Abschlussprüfung",
+     "date": "2025-12-19",
+     "height": 1080,
+     "width": 1920
+    }
+   ],
+   "complete": false,
+   "latest": 6,
+   "sources": [
+    {
+     "label": "NDR",
+     "page": "https://www.ardmediathek.de/video/Y3JpZDovL25kci5kZS8zZWZlNDI1NS05NjgwLTRiM2ItYWM0OS0xMTFlYjc2OTAyZWY",
+     "url": "https://ndr-progressive.ard-mcdn.de/progressive/2025/1217/TV-20251217-1243-3300.1080.mp4",
+     "kind": "video",
+     "expected": 2659
+    }
+   ],
+   "duration": 2659
+  }
+ ]
+}

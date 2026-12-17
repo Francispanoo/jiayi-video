@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>嘉驿影视</title>
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css">
+<script defer src="vendor/hls.light.min.js"></script><script defer src="links.js"></script><script defer src="verify.js"></script><script defer src="domestic.js"></script><script defer src="series.js"></script><script defer src="discover.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar"><button id="logo"><img src="icon.svg" width="37" alt="">嘉驿影视</button>
+<nav id="nav"><button data-to="home" class="active">发现</button><button data-to="rank">影视榜单</button><button data-to="kids">儿童专区</button><button data-to="recent">最近播放</button></nav>
+<div class="system"><div id="region" role="group" aria-label="片源地区"></div><span><i></i>本机运行</span><button id="help" title="使用说明与退出" aria-label="使用说明与退出" data-icon="help"></button></div></div></header>
+<main class="wrap">
+<form id="search"><span data-icon="search"></span><input id="query" aria-label="搜索片名或粘贴链接" placeholder="搜家在澳门、蒸蒸日上，或粘贴视频链接" maxlength="3000" autocomplete="off"><button type="button" id="clear" data-icon="close" aria-label="清空" hidden></button><label title="提交搜索时向公开索引发送片名"><input id="online" type="checkbox" checked>联网搜索</label><button class="mint" id="submit">搜索</button></form>
+<div id="message" role="status"></div>
+<div id="home"><div class="feature"><article id="hero"></article><aside id="side"></aside></div>
+<div class="line"><h2>电影与剧集</h2><div id="genres" class="tabs"></div></div>
+<div id="library" class="grid"></div><button class="more" id="moreLibrary" hidden>检测更多作品 ↓</button></div>
+<section id="rank" hidden></section>
+<section id="kids" hidden></section>
+<section id="recent" hidden></section>
+<section id="results" hidden></section>
+<footer>嘉驿影视 0.5　·　动画片源 © <a href="https://studio.blender.org/" target="_blank" rel="noopener">Blender Foundation / Blender Studio</a>　·　NASA SVS / Internet Archive / Wikimedia Commons / CGTN</footer>
+</main>
+<section id="player" hidden aria-label="播放窗口">
+<div id="drag"><strong id="now"></strong><button id="pip" title="系统画中画" data-icon="pip"></button><button id="mini" title="切换小窗大小" data-icon="small"></button><button id="full" title="全屏" data-icon="full"></button><button id="close" title="关闭" data-icon="close"></button></div>
+<div id="stage"></div>
+<div class="switch"><select id="lines" aria-label="切换来源和清晰度"></select><a target="_blank" rel="noopener noreferrer" id="origin">原站 ↗</a></div>
+<div id="status" role="status"></div>
+</section>
+<dialog id="episodes" aria-label="剧集选择"></dialog>
+<dialog id="about"><div class="line"><h2>使用嘉驿影视</h2><button data-icon="close" id="dismiss" aria-label="关闭说明"></button></div>
+<p><b>搜正片</b>　试试「家在澳门」「蒸蒸日上」或「星月征途」。国内和国际切换片单及榜单，内置作品两边通用。国际另有德语电影和剧集，可用原名搜索。</p>
+<p><b>高清筛选</b>　直连片源会联网读取视频开头，确认能解码、时长相符且至少 720p 才展示。通过结果缓存 10 分钟。切换网络后可在榜单重新检测。加载会消耗流量，不能保证整片全程流畅。</p>
+<p><b>儿童专区</b>　默认 6–7 岁，只有精选片目可点播。年龄建议仅供家长选片参考，专区不提供密码锁。</p>
+<p><b>粘贴链接</b>　支持 B 站、YouTube、PeerTube、Vimeo、Internet Archive 和公开的 HTTPS 视频直链。普通网页可以尝试小窗，受限内容请去原站。</p>
+<p><b>追剧</b>　选择「影视榜单 → 全集」可看完结剧，点击剧名和集号打开。国内剧由央视官网播放，国际整季节目支持站内小窗。网站打开时每 30 分钟检查一次更新。上次打开的集号保存在此浏览器。</p>
+<label class="optIn"><input type="checkbox" id="optYT">启用 YouTube 补充片单</label>
+<p>默认关闭。开启后可在国内榜单查看额外的热剧选集和电影，可能有平台广告。关闭后不再自动请求这些片源。</p>
+<p><b>看榜单</b>　剧集先选集，单片直接播放。档案热度按 Internet Archive 周访问量排列。平台榜仅显示能核对版本的高清条目，可能为空。近期上架按来源日期排列，包含重播。</p>
+<p><b>播放</b>　拖动标题栏移动小窗。可切换来源、画中画或全屏。只在当前浏览器记录片库和公开索引的播放条目，粘贴的外部链接不记入历史。</p>
+<p>使用前请确认有权观看。平台会接收相关请求。应用本身无广告，不收集账号信息。</p>
+<button class="sub" id="quit">退出本机服务</button></dialog>
+</body></html>
